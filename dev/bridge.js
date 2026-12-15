@@ -22,11 +22,15 @@ async function send(method, path, body) {
       const rows = [
         ...new Set(
           body
-            .split(/\r?\n/)
+            .split(/\r\n|[\r\n]/)
             .map(s => s.trim().toLowerCase())
             .filter(Boolean)
         )
       ]
+      if (
+        rows.some(s => !/^[a-z0-9._]{1,128}$/.test(s) || s === '.' || s === '_')
+      )
+        throw new Error('Invalid identifier. Check the list before importing.')
       for (let i = 0; i < rows.length; i += 30)
         await call(path, method, {
           identifiers: rows.slice(i, i + 30).join('\n')
@@ -63,6 +67,7 @@ const baseMixin = {
   data() {
     return {
       base_url: origin + '/',
+      providers: walletInfo.providers,
       g: {
         user: {
           admin: document.querySelector('#nostrnames').dataset.page === 'admin',

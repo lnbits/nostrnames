@@ -53,6 +53,7 @@
           <q-input
             filled
             v-model.trim="form.local_part"
+            :disable="!!invoice || creatingInvoice"
             label="Your name"
             placeholder="yourname"
             :error="availability.state === 'taken' || availability.state === 'invalid'"
@@ -67,12 +68,12 @@
             </template>
           </q-input>
 
-          <div class="q-mt-sm" style="min-height: 24px">
+          <div class="nip5-key-label q-mt-sm">
             <div
               v-if="availability.state === 'checking'"
               class="text-caption text-grey-7"
             >
-              <q-spinner-dots size="sm" class="q-mr-xs"></q-spinner-dots>
+              <q-icon name="sync" class="q-mr-xs rotating" size="sm"></q-icon>
               Checking availability…
             </div>
             <div
@@ -404,7 +405,7 @@
           </q-btn>
         </template>
       </q-input>
-      <div class="q-mt-sm" style="min-height: 20px">
+      <div class="nip5-summary q-mt-sm">
         <q-chip
           v-if="pubkeyState === 'npub' || pubkeyState === 'hex'"
           dense
@@ -481,6 +482,11 @@
       <!-- Actions: secondary back-to-name on the left, primary pay on
            the right. Stack on xs so the primary CTA is always full width
            where thumbs land. -->
+      <q-toggle
+        v-if="provider && availability.price>0"
+        v-model="fiat"
+        :label="'Pay with '+provider"
+      />
       <div class="row q-col-gutter-sm q-mt-lg items-center">
         <div class="col-12 col-sm-auto">
           <q-btn
@@ -498,11 +504,13 @@
             unelevated
             color="primary"
             icon-right="flash_on"
-            label="Generate Lightning invoice"
+            :label="availability.price===0?'Claim identity':fiat?'Proceed to checkout':'Generate Lightning invoice'"
             class="full-width"
             :loading="creatingInvoice"
             :disable="pubkeyState !== 'npub' && pubkeyState !== 'hex'"
             @click="createAddress"
+            ><template #loading
+              ><q-icon name="sync" class="rotating"></q-icon></template
           ></q-btn>
         </div>
       </div>
@@ -536,8 +544,7 @@
 
       <q-responsive
         :ratio="1"
-        class="q-mx-auto cursor-pointer"
-        style="max-width: 280px"
+        class="nip5-invoice q-mx-auto cursor-pointer"
         @click="openInWallet"
       >
         <qrcode-vue
@@ -566,7 +573,7 @@
             outline
             color="primary"
             icon="open_in_new"
-            label="Copy to wallet"
+            :label="fiat?'Open checkout':'Copy to wallet'"
             class="full-width"
             @click="openInWallet"
           ></q-btn>
@@ -574,7 +581,7 @@
       </div>
 
       <div class="text-caption text-grey-7">
-        <q-spinner-dots size="sm" class="q-mr-xs"></q-spinner-dots>
+        <q-icon name="sync" class="q-mr-xs rotating" size="sm"></q-icon>
         Waiting for payment…
       </div>
     </q-card>

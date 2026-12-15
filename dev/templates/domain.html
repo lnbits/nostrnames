@@ -112,6 +112,15 @@
         label="Advanced"
         header-class="text-grey-7"
       >
+        <q-select
+          v-if="providers.length && domainForm.data.currency!=='sats'"
+          filled
+          dense
+          clearable
+          v-model="domainForm.data.fiat_provider"
+          :options="providers"
+          label="Optional fiat checkout provider"
+        />
         <q-input
           filled
           dense

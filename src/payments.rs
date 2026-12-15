@@ -218,13 +218,25 @@ pub fn retry(input: Value) -> Result {
 pub fn recover(_: Value) -> Result {
     // All reads are private to the scheduled user. External effects run
     // after activation commits and consume one durable operation per sale.
-    for mut a in host::page::<Address>("addresses", json!({"state":"pending"}), "time", 3, 0, None)?
-    {
-        settle(&mut a)?;
-    }
-    for mut a in host::page::<Address>("addresses", json!({"state":"refund"}), "time", 3, 0, None)?
-    {
-        refunded(&mut a)?;
+    // Advance the queue even when a host status call fails. Old unpaid
+    // invoices and unresolved guest refunds must not starve newer orders.
+    for state in ["pending", "refund"] {
+        for mut a in host::page::<Address>(
+            "addresses",
+            json!({"state":state}),
+            "checked_at",
+            3,
+            0,
+            None,
+        )? {
+            a.checked_at = host::now();
+            api::persist(&a, None)?;
+            if state == "pending" {
+                settle(&mut a)?;
+            } else {
+                refunded(&mut a)?;
+            }
+        }
     }
     for mut job in host::page::<Value>("bonuses", json!({"state":"ready"}), "id", 3, 0, None)? {
         reward(&mut job)?;

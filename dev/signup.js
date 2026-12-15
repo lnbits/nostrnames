@@ -38,10 +38,15 @@ function makeSignup(baseMixin, info, context) {
         currency,
         baseCost,
         maxYears,
+        fiat: false,
+        provider: info.fiat_provider,
         form: {
           local_part: initialIdentifier || '',
           pubkey: '',
-          years: 1,
+          years: Math.min(
+            maxYears,
+            Math.max(1, parseInt(context.query.years) || 1)
+          ),
           promo_code: '',
           referer: ''
         },
@@ -208,12 +213,17 @@ function makeSignup(baseMixin, info, context) {
         if (el) el.scrollIntoView({behavior: 'smooth', block: 'center'})
       },
       openInWallet() {
-        // Hand the invoice to the OS protocol handler. Done via a click
-        // handler rather than an <a href="lightning:..."> so wallet browser
-        // extensions (Alby etc.) don't decorate our markup with their own
-        // floating icons.
+        // The parent only accepts HTTP(S) links. Copy the URI for a wallet.
         if (!this.invoice || !this.invoice.payment_request) return
-        this.copyText(this.invoice.payment_request, 'Invoice copied')
+        if (this.fiat)
+          return request({
+            action: 'navigation.open_new_tab',
+            url: this.invoice.payment_request
+          }).catch(error)
+        this.copyText(
+          'lightning:' + this.invoice.payment_request,
+          'Wallet URI copied'
+        )
       },
       async pasteFromClipboard() {
         try {
@@ -240,6 +250,7 @@ function makeSignup(baseMixin, info, context) {
           years: this.form.years,
           create_invoice: true
         }
+        if (this.fiat) payload.fiat_provider = this.provider
         if (signupProfile) Object.assign(payload, signupProfile)
         if (this.form.promo_code) payload.promo_code = this.form.promo_code
         if (this.form.referer) payload.referer = this.form.referer

@@ -180,10 +180,13 @@ pub fn page<T: DeserializeOwned>(
 }
 
 pub fn public(table: &str, id: &str) -> Result<Option<Value>> {
+    public_in(table, id, None)
+}
+pub fn public_in(table: &str, id: &str, tx: Option<&str>) -> Result<Option<Value>> {
     let row = wit::storage_get_public(&wit::StorageGetRequest {
         table: table.into(),
         id: id.into(),
-        tx_id: None,
+        tx_id: tx.map(str::to_owned),
     });
     row.data_json
         .map(|s| serde_json::from_str(&s).map_err(|_| "Invalid public record."))

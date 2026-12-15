@@ -396,6 +396,7 @@ pub struct Address {
     pub active: bool,
     pub expires_at: u64,
     pub time: u64,
+    pub checked_at: u64,
     pub reimburse_amount: u64,
     pub state: String,
     pub provider: String,

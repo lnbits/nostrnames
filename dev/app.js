@@ -19,8 +19,10 @@ async function start() {
     }
   } else {
     walletInfo = await call('/wallets')
-    if (domain_id) view = makeDomain(baseMixin, await call(api), context)
-    else {
+    if (domain_id) {
+      root.classList.add('domain')
+      view = makeDomain(baseMixin, await call(api), context)
+    } else {
       root.classList.add('dashboard')
       view = makeIndex(baseMixin, null, context)
     }

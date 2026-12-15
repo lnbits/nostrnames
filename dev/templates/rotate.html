@@ -94,7 +94,7 @@
           </q-btn>
         </template>
       </q-input>
-      <div class="q-mt-sm" style="min-height: 20px">
+      <div class="nip5-summary q-mt-sm">
         <q-chip
           v-if="pubkeyState === 'npub' || pubkeyState === 'hex'"
           dense
@@ -149,17 +149,13 @@
       >
         <div class="text-subtitle2 q-mb-sm">Review change</div>
         <div class="row items-center no-wrap q-mb-xs">
-          <div class="col-auto text-caption text-grey-7" style="width: 48px">
-            From
-          </div>
+          <div class="nip5-hint col-auto text-caption text-grey-7">From</div>
           <div class="col text-monospace text-grey-8">
             <span v-text="truncate(currentPubkey, 14, 6)"></span>
           </div>
         </div>
         <div class="row items-center no-wrap">
-          <div class="col-auto text-caption text-grey-7" style="width: 48px">
-            To
-          </div>
+          <div class="nip5-hint col-auto text-caption text-grey-7">To</div>
           <div class="col text-monospace text-primary text-weight-medium">
             <span v-text="truncate(form.pubkey, 14, 6)"></span>
           </div>
@@ -199,6 +195,8 @@
           :loading="submitting"
           :disable="!canSubmit"
           @click="rotateKey"
+          ><template #loading
+            ><q-icon name="sync" class="rotating"></q-icon></template
         ></q-btn>
       </div>
     </q-card>

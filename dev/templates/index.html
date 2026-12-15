@@ -302,7 +302,7 @@
                   >
                     <q-tooltip>More actions</q-tooltip>
                     <q-menu auto-close>
-                      <q-list dense style="min-width: 200px">
+                      <q-list dense class="nip5-menu">
                         <q-item clickable @click="openLookupTester(props.row)">
                           <q-item-section avatar>
                             <q-icon name="fact_check"></q-icon>
@@ -522,10 +522,10 @@
                   >
                     <q-tooltip>More actions</q-tooltip>
                     <q-menu auto-close>
-                      <q-list dense style="min-width: 200px">
+                      <q-list dense class="nip5-menu">
                         <q-item
                           clickable
-                          :disable="props.row.active == true"
+                          :disable="props.row.state !== 'draft'"
                           @click="activateAddress(props.row.domain_id, props.row.id)"
                         >
                           <q-item-section avatar>
@@ -639,7 +639,7 @@
             <q-card flat>
               <q-card-section class="q-pb-sm">
                 <div class="text-subtitle2 q-mb-sm">Usage</div>
-                <ol class="q-my-none q-pl-md" style="line-height: 1.6">
+                <ol class="nip5-instructions q-my-none q-pl-md">
                   <li>Click <strong>Add domain</strong>.</li>
                   <li>
                     Pick a wallet, currency, base price per year, and the domain
@@ -660,17 +660,11 @@
                   Proxy your domain's well-known endpoint to LNbits:
                 </div>
                 <div class="text-caption text-grey-7">From</div>
-                <div
-                  class="text-monospace text-caption q-mb-sm"
-                  style="overflow-wrap: anywhere; word-break: break-all"
-                >
+                <div class="nip5-url text-monospace text-caption q-mb-sm">
                   https://{your_domain}/.well-known/nostr.json
                 </div>
                 <div class="text-caption text-grey-7">To</div>
-                <div
-                  class="text-monospace text-caption"
-                  style="overflow-wrap: anywhere; word-break: break-all"
-                >
+                <div class="nip5-url text-monospace text-caption">
                   https://{your_lnbits}/api/v1/ext/nostrnames/domain/{domain_id}/nostr.json
                 </div>
               </q-card-section>
@@ -680,30 +674,15 @@
               <q-card-section>
                 <div class="text-subtitle2 q-mb-sm">Example nginx config</div>
                 <pre
-                  class="nip5-code-block q-pa-md rounded-borders"
-                  style="
-                    overflow-x: auto;
-                    font-size: 11px;
-                    white-space: pre;
-                    margin: 0;
-                  "
+                  class="nip5-example nip5-code-block q-pa-md rounded-borders"
                 >
-proxy_cache_path /tmp/nginx_cache keys_zone=nip5_cache:5m
-    levels=1:2 inactive=300s max_size=100m use_temp_path=off;
-
-location /.well-known/nostr.json {
+location = /.well-known/nostr.json {
     proxy_pass https://{your_lnbits}/api/v1/ext/nostrnames/domain/{domain_id}/nostr.json;
     proxy_set_header Host {your_lnbits};
     proxy_ssl_server_name on;
 
-    expires 5m;
-    add_header Cache-Control "public, no-transform";
-
-    proxy_cache nip5_cache;
-    proxy_cache_lock on;
-    proxy_cache_valid 200 300s;
-    proxy_cache_use_stale error timeout invalid_header updating
-        http_500 http_502 http_503 http_504;
+    proxy_no_cache 1;
+    proxy_cache_bypass 1;
 }</pre>
               </q-card-section>
 
@@ -719,13 +698,7 @@ location /.well-known/nostr.json {
                   domain ID shown next to your domain in the table above.
                 </div>
                 <pre
-                  class="nip5-code-block q-pa-md rounded-borders"
-                  style="
-                    overflow-x: auto;
-                    font-size: 11px;
-                    white-space: pre;
-                    margin: 0;
-                  "
+                  class="nip5-example nip5-code-block q-pa-md rounded-borders"
                 >
 {your_domain} {
     handle /.well-known/nostr.json {
@@ -733,7 +706,7 @@ location /.well-known/nostr.json {
             header_up Host {your_lnbits}
             rewrite /api/v1/ext/nostrnames/domain/{domain_id}/nostr.json?{query}
         }
-        header Cache-Control "public, max-age=300, no-transform"
+        header Cache-Control "no-store"
     }
 
     # ...your other site config...
@@ -1038,12 +1011,13 @@ location /.well-known/nostr.json {
   <q-dialog v-model="formDialog.show" position="top" @hide="closeFormDialog">
     <q-card class="q-pa-lg q-pt-xl nip5-dialog-card">
       <div class="text-h6 q-mb-md">Add domain</div>
-      <q-form @submit="saveDomain" class="q-gutter-md">
+      <div role="form" class="q-gutter-md">
         <q-select
           v-if="!formDialog.data.id"
           filled
           dense
           emit-value
+          map-options
           v-model="formDialog.data.wallet"
           :options="g.user.walletOptions"
           label="Wallet"
@@ -1093,14 +1067,14 @@ location /.well-known/nostr.json {
             unelevated
             color="primary"
             :disable="formDialog.data.wallet == null || formDialog.data.currency == null"
-            type="submit"
+            @click="saveDomain"
             label="Create domain"
           ></q-btn>
           <q-btn v-close-popup flat color="grey-7" class="q-ml-auto"
             >Cancel</q-btn
           >
         </div>
-      </q-form>
+      </div>
     </q-card>
   </q-dialog>
 
@@ -1119,12 +1093,13 @@ location /.well-known/nostr.json {
         Use this to create or edit a verified identity without requiring a
         Lightning payment.
       </div>
-      <q-form @submit="saveAddress" class="q-gutter-md">
+      <div role="form" class="q-gutter-md">
         <q-select
           v-if="!addressFormDialog.data.id"
           filled
           dense
           emit-value
+          map-options
           v-model="addressFormDialog.data.domain_id"
           :options="domainOptions"
           label="Domain"
@@ -1183,7 +1158,7 @@ location /.well-known/nostr.json {
             unelevated
             color="primary"
             :disable="addressFormDialog.data.domain_id == null || addressFormDialog.data.pubkey == null || addressFormDialog.data.local_part == null"
-            type="submit"
+            @click="saveAddress"
           >
             <span v-if="!addressFormDialog.data.id">Create identity</span>
             <span v-else>Update identity</span>
@@ -1192,7 +1167,7 @@ location /.well-known/nostr.json {
             >Cancel</q-btn
           >
         </div>
-      </q-form>
+      </div>
     </q-card>
   </q-dialog>
 
@@ -1208,7 +1183,7 @@ location /.well-known/nostr.json {
         popularity-pricing rules you configure per domain.
       </div>
 
-      <q-form @submit="addDomainRanking" class="q-gutter-md">
+      <div role="form" class="q-gutter-md">
         <!-- Step 1: pick tier -->
         <div>
           <div class="text-caption text-weight-medium q-mb-xs">
@@ -1298,7 +1273,7 @@ location /.well-known/nostr.json {
             ></span>
             to tier
             <strong v-text="rankLabel(rankingFormDialog.data.bucket)"></strong>,
-            overwriting any existing assignment for them.
+            keeping any higher priority tier already assigned.
           </div>
         </q-banner>
 
@@ -1306,7 +1281,7 @@ location /.well-known/nostr.json {
           <q-btn
             unelevated
             color="primary"
-            type="submit"
+            @click="addDomainRanking"
             icon="save"
             label="Save tier"
             :disable="!bulkIdentifierStats.unique"
@@ -1315,7 +1290,7 @@ location /.well-known/nostr.json {
             >Cancel</q-btn
           >
         </div>
-      </q-form>
+      </div>
     </q-card>
   </q-dialog>
 
@@ -1331,7 +1306,7 @@ location /.well-known/nostr.json {
         move it to a different tier if needed.
       </div>
 
-      <q-form @submit.prevent="searchIdentifier" class="q-gutter-md">
+      <div role="form" class="q-gutter-md">
         <div class="row q-col-gutter-sm items-start">
           <div class="col">
             <q-input
@@ -1352,13 +1327,14 @@ location /.well-known/nostr.json {
           <div class="col-auto">
             <q-btn
               @click="searchIdentifier"
-              type="submit"
               unelevated
               color="primary"
               icon="search"
               label="Look up"
               :loading="identifierFormDialog.searching"
               :disable="!identifierFormDialog.data.searchText"
+              ><template #loading
+                ><q-icon name="sync" class="rotating"></q-icon></template
             ></q-btn>
           </div>
         </div>
@@ -1459,7 +1435,7 @@ location /.well-known/nostr.json {
           <q-space></q-space>
           <q-btn v-close-popup flat color="grey-7" label="Close"></q-btn>
         </div>
-      </q-form>
+      </div>
     </q-card>
   </q-dialog>
 
@@ -1481,7 +1457,7 @@ location /.well-known/nostr.json {
         Global settings that apply across every domain in this extension.
       </div>
 
-      <q-form @submit="updateSettings" class="q-gutter-md">
+      <div role="form" class="q-gutter-md">
         <q-expansion-item
           default-opened
           icon="trending_up"
@@ -1676,14 +1652,14 @@ location /.well-known/nostr.json {
           <q-btn
             unelevated
             color="primary"
-            type="submit"
+            @click="updateSettings"
             label="Save settings"
           ></q-btn>
           <q-btn v-close-popup flat color="grey-7" class="q-ml-auto"
             >Cancel</q-btn
           >
         </div>
-      </q-form>
+      </div>
     </q-card>
   </q-dialog>
 
@@ -1775,8 +1751,7 @@ location /.well-known/nostr.json {
           </q-chip>
         </div>
         <pre
-          class="nip5-code-block q-pa-md rounded-borders q-mt-xs"
-          style="overflow-x: auto; font-size: 12px"
+          class="nip5-json nip5-code-block q-pa-md rounded-borders q-mt-xs"
           v-text="lookupDialog.result"
         ></pre>
         <div v-if="!lookupDialog.match" class="text-caption text-grey-7">

@@ -91,6 +91,20 @@ fn save(input: Value, old: Option<Domain>) -> Result {
         config: Policy::parse(&input["cost_extra"], old.as_ref().map(|d| &d.config))?,
         provider,
     };
+    if let Some(old) = &old
+        && old.config.transfer_digest != row.config.transfer_digest
+        && !host::page::<Value>(
+            "addresses",
+            json!({"domain_id":row.id,"locked":true}),
+            "id",
+            1,
+            0,
+            None,
+        )?
+        .is_empty()
+    {
+        return Err("Finish locked transfers before changing the transfer secret.");
+    }
     host::ensure_job()?;
     host::set("domains", &row)?;
     Ok(row.view())
@@ -134,6 +148,7 @@ pub fn persist(item: &Address, tx: Option<&str>) -> Result<()> {
         .ok_or("Invalid address.")?
         .retain(|k, _| !matches!(k.as_str(), "reimburse_amount" | "promo_code_status"));
     row["view"] = json!(public.to_string());
+    row["locked"] = json!(!item.detail.lock.is_empty());
     host::set_in("addresses", &row, tx)
 }
 pub fn addresses(input: Value) -> Result {
@@ -502,7 +517,7 @@ pub fn delete(input: Value) -> Result {
             host::remove("claims", &c, tx)?;
         }
         if host::exists_in("delivery", &a.id, Some(tx)) {
-            host::remove("delivery", &a.id, tx)?
+            provider::retire(&a, tx)?
         }
         host::remove("addresses", &a.id, tx)?;
         Ok(json!({"success":true}))
@@ -541,7 +556,7 @@ fn move_identity(input: Value, action: &str) -> Result {
     )?;
     let (id, _) = secret.split_once('.').ok_or("Access denied.")?;
     let mut a: Address = host::get("addresses", id)?;
-    if !a.live(host::now()) {
+    if !a.live(host::now()) && action != "unlock" {
         return Err("Identifier unavailable.");
     }
     if locking {

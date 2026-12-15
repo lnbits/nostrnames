@@ -20,9 +20,46 @@ canvas {
   }
 }
 
-#nostrnames:not(.dashboard) {
-  padding: 16px;
+@media (min-width: 1210px) and (max-width: 1439px) {
+  #nostrnames.domain .col-lg-8 {
+    width: 66.66667%;
+  }
+  #nostrnames.domain .col-lg-4 {
+    width: 33.33333%;
+  }
 }
 .nip5-bottom {
   z-index: 20;
+}
+.nip5-summary {
+  min-height: 20px;
+}
+.nip5-hint {
+  width: 48px;
+}
+.nip5-key-label {
+  min-height: 24px;
+}
+.nip5-invoice {
+  max-width: 280px;
+}
+.nip5-menu {
+  min-width: 200px;
+}
+.nip5-instructions {
+  line-height: 1.6;
+}
+.nip5-url {
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+.nip5-example {
+  overflow-x: auto;
+  font-size: 11px;
+  white-space: pre;
+  margin: 0;
+}
+.nip5-json {
+  overflow-x: auto;
+  font-size: 12px;
 }

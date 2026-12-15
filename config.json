@@ -288,6 +288,48 @@
   ],
   "api_routes": [
     {
+      "method": "PUT",
+      "path": "/domain/{domain_id}/address/lock",
+      "export": "lock",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/domain/{domain_id}/address/unlock",
+      "export": "unlock",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/domain/{domain_id}/address/transfer",
+      "export": "transfer",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
       "method": "GET",
       "path": "/wallets",
       "export": "wallets",
@@ -567,21 +609,6 @@
       }
     },
     {
-      "method": "DELETE",
-      "path": "/user/domain/{domain_id}/address/{address_id}",
-      "export": "delete-user",
-      "auth": "public",
-      "response_mode": "http",
-      "path_params": {
-        "domain_id": "domain_id",
-        "address_id": "address_id"
-      },
-      "ownerContext": {
-        "table": "domains",
-        "idParam": "domain_id"
-      }
-    },
-    {
       "method": "POST",
       "path": "/user/domain/{domain_id}/address/{address_id}/delete",
       "export": "delete-user",
@@ -605,48 +632,6 @@
       "path_params": {
         "domain_id": "domain_id",
         "address_id": "address_id"
-      },
-      "ownerContext": {
-        "table": "domains",
-        "idParam": "domain_id"
-      }
-    },
-    {
-      "method": "PUT",
-      "path": "/domain/{domain_id}/address/lock",
-      "export": "lock",
-      "auth": "public",
-      "response_mode": "http",
-      "path_params": {
-        "domain_id": "domain_id"
-      },
-      "ownerContext": {
-        "table": "domains",
-        "idParam": "domain_id"
-      }
-    },
-    {
-      "method": "PUT",
-      "path": "/domain/{domain_id}/address/unlock",
-      "export": "unlock",
-      "auth": "public",
-      "response_mode": "http",
-      "path_params": {
-        "domain_id": "domain_id"
-      },
-      "ownerContext": {
-        "table": "domains",
-        "idParam": "domain_id"
-      }
-    },
-    {
-      "method": "PUT",
-      "path": "/domain/{domain_id}/address/transfer",
-      "export": "transfer",
-      "auth": "public",
-      "response_mode": "http",
-      "path_params": {
-        "domain_id": "domain_id"
       },
       "ownerContext": {
         "table": "domains",
@@ -823,6 +808,12 @@
           "table_name": "credits",
           "public_fields": [
             "paid"
+          ]
+        },
+        {
+          "table_name": "provisioning",
+          "public_fields": [
+            "state"
           ]
         }
       ]

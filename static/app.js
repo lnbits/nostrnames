@@ -55,79 +55,99 @@ const _hoisted_41 = {
   class: "text-grey-5"
 }
 const _hoisted_42 = { class: "col-12 col-md-4 q-gutter-y-md" }
-const _hoisted_43 = { class: "row q-mt-lg" }
-const _hoisted_44 = { class: "text-h6 q-mb-xs" }
-const _hoisted_45 = { key: 0 }
-const _hoisted_46 = { key: 1 }
-const _hoisted_47 = ["textContent"]
-const _hoisted_48 = { class: "row q-mt-lg" }
-const _hoisted_49 = { key: 0 }
-const _hoisted_50 = { key: 1 }
-const _hoisted_51 = { class: "row items-center no-wrap q-mb-xs" }
-const _hoisted_52 = { class: "row items-center no-wrap q-mb-xs" }
-const _hoisted_53 = {
+const _hoisted_43 = {
+  role: "form",
+  class: "q-gutter-md"
+}
+const _hoisted_44 = { class: "row q-mt-lg" }
+const _hoisted_45 = { class: "text-h6 q-mb-xs" }
+const _hoisted_46 = { key: 0 }
+const _hoisted_47 = { key: 1 }
+const _hoisted_48 = {
+  role: "form",
+  class: "q-gutter-md"
+}
+const _hoisted_49 = ["textContent"]
+const _hoisted_50 = { class: "row q-mt-lg" }
+const _hoisted_51 = { key: 0 }
+const _hoisted_52 = { key: 1 }
+const _hoisted_53 = { class: "row items-center no-wrap q-mb-xs" }
+const _hoisted_54 = {
+  role: "form",
+  class: "q-gutter-md"
+}
+const _hoisted_55 = { class: "row items-center no-wrap q-mb-xs" }
+const _hoisted_56 = {
   key: 0,
   class: "row items-center q-col-gutter-sm q-mt-sm"
 }
-const _hoisted_54 = { class: "col-auto" }
-const _hoisted_55 = ["textContent"]
-const _hoisted_56 = {
+const _hoisted_57 = { class: "col-auto" }
+const _hoisted_58 = ["textContent"]
+const _hoisted_59 = {
   key: 0,
   class: "col-auto"
 }
-const _hoisted_57 = ["textContent"]
-const _hoisted_58 = { class: "text-caption" }
-const _hoisted_59 = ["textContent"]
 const _hoisted_60 = ["textContent"]
-const _hoisted_61 = ["textContent"]
-const _hoisted_62 = { class: "row q-mt-lg" }
-const _hoisted_63 = { class: "row items-center no-wrap q-mb-xs" }
-const _hoisted_64 = { class: "row q-col-gutter-sm items-start" }
-const _hoisted_65 = { class: "col" }
-const _hoisted_66 = { class: "col-auto" }
+const _hoisted_61 = { class: "text-caption" }
+const _hoisted_62 = ["textContent"]
+const _hoisted_63 = ["textContent"]
+const _hoisted_64 = ["textContent"]
+const _hoisted_65 = { class: "row q-mt-lg" }
+const _hoisted_66 = { class: "row items-center no-wrap q-mb-xs" }
 const _hoisted_67 = {
+  role: "form",
+  class: "q-gutter-md"
+}
+const _hoisted_68 = { class: "row q-col-gutter-sm items-start" }
+const _hoisted_69 = { class: "col" }
+const _hoisted_70 = { class: "col-auto" }
+const _hoisted_71 = {
   key: 0,
   class: "nip5-empty-state"
 }
-const _hoisted_68 = { class: "text-caption" }
-const _hoisted_69 = ["textContent"]
-const _hoisted_70 = { class: "row items-center no-wrap q-mb-md" }
-const _hoisted_71 = { class: "col" }
-const _hoisted_72 = ["textContent"]
-const _hoisted_73 = { class: "text-caption text-grey-7" }
-const _hoisted_74 = ["textContent"]
-const _hoisted_75 = { class: "row q-mt-md" }
-const _hoisted_76 = { class: "row q-mt-sm" }
-const _hoisted_77 = { class: "row items-center no-wrap q-mb-xs" }
+const _hoisted_72 = { class: "text-caption" }
+const _hoisted_73 = ["textContent"]
+const _hoisted_74 = { class: "row items-center no-wrap q-mb-md" }
+const _hoisted_75 = { class: "col" }
+const _hoisted_76 = ["textContent"]
+const _hoisted_77 = { class: "text-caption text-grey-7" }
 const _hoisted_78 = ["textContent"]
-const _hoisted_79 = ["textContent"]
-const _hoisted_80 = { class: "q-mt-md" }
-const _hoisted_81 = {
+const _hoisted_79 = { class: "row q-mt-md" }
+const _hoisted_80 = { class: "row q-mt-sm" }
+const _hoisted_81 = { class: "row items-center no-wrap q-mb-xs" }
+const _hoisted_82 = {
+  role: "form",
+  class: "q-gutter-md"
+}
+const _hoisted_83 = ["textContent"]
+const _hoisted_84 = ["textContent"]
+const _hoisted_85 = { class: "q-mt-md" }
+const _hoisted_86 = {
   key: 1,
   class: "text-caption text-grey-7 q-mt-xs"
 }
-const _hoisted_82 = ["textContent"]
-const _hoisted_83 = ["textContent"]
-const _hoisted_84 = { class: "row q-mt-lg" }
-const _hoisted_85 = { class: "text-grey-7 text-caption" }
-const _hoisted_86 = ["textContent"]
-const _hoisted_87 = {
+const _hoisted_87 = ["textContent"]
+const _hoisted_88 = ["textContent"]
+const _hoisted_89 = { class: "row q-mt-lg" }
+const _hoisted_90 = { class: "text-grey-7 text-caption" }
+const _hoisted_91 = ["textContent"]
+const _hoisted_92 = {
   key: 0,
   class: "q-mt-md"
 }
-const _hoisted_88 = { class: "row q-mt-md q-gutter-sm" }
-const _hoisted_89 = {
+const _hoisted_93 = { class: "row q-mt-md q-gutter-sm" }
+const _hoisted_94 = {
   key: 1,
   class: "q-mt-md"
 }
-const _hoisted_90 = { class: "row items-center" }
-const _hoisted_91 = ["textContent"]
-const _hoisted_92 = ["textContent"]
-const _hoisted_93 = {
+const _hoisted_95 = { class: "row items-center" }
+const _hoisted_96 = ["textContent"]
+const _hoisted_97 = ["textContent"]
+const _hoisted_98 = {
   key: 0,
   class: "text-caption text-grey-7"
 }
-const _hoisted_94 = ["onClick"]
+const _hoisted_99 = ["onClick"]
 
 return function render(_ctx, _cache) {
   const _component_q_icon = _resolveComponent("q-icon")
@@ -152,7 +172,6 @@ return function render(_ctx, _cache) {
   const _component_q_chip = _resolveComponent("q-chip")
   const _component_q_expansion_item = _resolveComponent("q-expansion-item")
   const _component_q_select = _resolveComponent("q-select")
-  const _component_q_form = _resolveComponent("q-form")
   const _component_q_dialog = _resolveComponent("q-dialog")
   const _component_q_banner = _resolveComponent("q-banner")
   const _component_q_space = _resolveComponent("q-space")
@@ -704,7 +723,7 @@ return function render(_ctx, _cache) {
                                       default: _withCtx(() => [
                                         _createVNode(_component_q_list, {
                                           dense: "",
-                                          style: {"min-width":"200px"}
+                                          class: "nip5-menu"
                                         }, {
                                           default: _withCtx(() => [
                                             _createVNode(_component_q_item, {
@@ -1063,12 +1082,12 @@ return function render(_ctx, _cache) {
                                   default: _withCtx(() => [
                                     _createVNode(_component_q_list, {
                                       dense: "",
-                                      style: {"min-width":"200px"}
+                                      class: "nip5-menu"
                                     }, {
                                       default: _withCtx(() => [
                                         _createVNode(_component_q_item, {
                                           clickable: "",
-                                          disable: props.row.active == true,
+                                          disable: props.row.state !== 'draft',
                                           onClick: $event => (_ctx.activateAddress(props.row.domain_id, props.row.id))
                                         }, {
                                           default: _withCtx(() => [
@@ -1286,10 +1305,7 @@ return function render(_ctx, _cache) {
                           _createVNode(_component_q_card_section, { class: "q-pb-sm" }, {
                             default: _withCtx(() => [...(_cache[53] || (_cache[53] = [
                               _createElementVNode("div", { class: "text-subtitle2 q-mb-sm" }, "Usage", -1 /* CACHED */),
-                              _createElementVNode("ol", {
-                                class: "q-my-none q-pl-md",
-                                style: {"line-height":"1.6"}
-                              }, [
+                              _createElementVNode("ol", { class: "nip5-instructions q-my-none q-pl-md" }, [
                                 _createElementVNode("li", null, [
                                   _createTextVNode("Click "),
                                   _createElementVNode("strong", null, "Add domain"),
@@ -1308,15 +1324,9 @@ return function render(_ctx, _cache) {
                               _createElementVNode("div", { class: "text-subtitle2 q-mb-sm" }, "Installation", -1 /* CACHED */),
                               _createElementVNode("div", { class: "text-caption text-grey-8 q-mb-sm" }, " Proxy your domain's well-known endpoint to LNbits: ", -1 /* CACHED */),
                               _createElementVNode("div", { class: "text-caption text-grey-7" }, "From", -1 /* CACHED */),
-                              _createElementVNode("div", {
-                                class: "text-monospace text-caption q-mb-sm",
-                                style: {"overflow-wrap":"anywhere","word-break":"break-all"}
-                              }, " https://{your_domain}/.well-known/nostr.json ", -1 /* CACHED */),
+                              _createElementVNode("div", { class: "nip5-url text-monospace text-caption q-mb-sm" }, " https://{your_domain}/.well-known/nostr.json ", -1 /* CACHED */),
                               _createElementVNode("div", { class: "text-caption text-grey-7" }, "To", -1 /* CACHED */),
-                              _createElementVNode("div", {
-                                class: "text-monospace text-caption",
-                                style: {"overflow-wrap":"anywhere","word-break":"break-all"}
-                              }, " https://{your_lnbits}/api/v1/ext/nostrnames/domain/{domain_id}/nostr.json ", -1 /* CACHED */)
+                              _createElementVNode("div", { class: "nip5-url text-monospace text-caption" }, " https://{your_lnbits}/api/v1/ext/nostrnames/domain/{domain_id}/nostr.json ", -1 /* CACHED */)
                             ]))]),
                             _: 1 /* STABLE */
                           }),
@@ -1324,10 +1334,7 @@ return function render(_ctx, _cache) {
                           _createVNode(_component_q_card_section, null, {
                             default: _withCtx(() => [...(_cache[55] || (_cache[55] = [
                               _createElementVNode("div", { class: "text-subtitle2 q-mb-sm" }, "Example nginx config", -1 /* CACHED */),
-                              _createElementVNode("pre", {
-                                class: "nip5-code-block q-pa-md rounded-borders",
-                                style: {"overflow-x":"auto","font-size":"11px","white-space":"pre","margin":"0"}
-                              }, "proxy_cache_path /tmp/nginx_cache keys_zone=nip5_cache:5m\n    levels=1:2 inactive=300s max_size=100m use_temp_path=off;\n\nlocation /.well-known/nostr.json {\n    proxy_pass https://{your_lnbits}/api/v1/ext/nostrnames/domain/{domain_id}/nostr.json;\n    proxy_set_header Host {your_lnbits};\n    proxy_ssl_server_name on;\n\n    expires 5m;\n    add_header Cache-Control \"public, no-transform\";\n\n    proxy_cache nip5_cache;\n    proxy_cache_lock on;\n    proxy_cache_valid 200 300s;\n    proxy_cache_use_stale error timeout invalid_header updating\n        http_500 http_502 http_503 http_504;\n}", -1 /* CACHED */)
+                              _createElementVNode("pre", { class: "nip5-example nip5-code-block q-pa-md rounded-borders" }, "location = /.well-known/nostr.json {\n    proxy_pass https://{your_lnbits}/api/v1/ext/nostrnames/domain/{domain_id}/nostr.json;\n    proxy_set_header Host {your_lnbits};\n    proxy_ssl_server_name on;\n\n    proxy_no_cache 1;\n    proxy_cache_bypass 1;\n}", -1 /* CACHED */)
                             ]))]),
                             _: 1 /* STABLE */
                           }),
@@ -1342,10 +1349,7 @@ return function render(_ctx, _cache) {
                                 _createElementVNode("span", { class: "text-monospace" }, "{domain_id}"),
                                 _createTextVNode(" with the domain ID shown next to your domain in the table above. ")
                               ], -1 /* CACHED */),
-                              _createElementVNode("pre", {
-                                class: "nip5-code-block q-pa-md rounded-borders",
-                                style: {"overflow-x":"auto","font-size":"11px","white-space":"pre","margin":"0"}
-                              }, "{your_domain} {\n    handle /.well-known/nostr.json {\n        reverse_proxy https://{your_lnbits} {\n            header_up Host {your_lnbits}\n            rewrite /api/v1/ext/nostrnames/domain/{domain_id}/nostr.json?{query}\n        }\n        header Cache-Control \"public, max-age=300, no-transform\"\n    }\n\n    # ...your other site config...\n}", -1 /* CACHED */),
+                              _createElementVNode("pre", { class: "nip5-example nip5-code-block q-pa-md rounded-borders" }, "{your_domain} {\n    handle /.well-known/nostr.json {\n        reverse_proxy https://{your_lnbits} {\n            header_up Host {your_lnbits}\n            rewrite /api/v1/ext/nostrnames/domain/{domain_id}/nostr.json?{query}\n        }\n        header Cache-Control \"no-store\"\n    }\n\n    # ...your other site config...\n}", -1 /* CACHED */),
                               _createElementVNode("div", { class: "text-caption text-grey-7 q-mt-sm" }, " Caddy auto-provisions TLS, so no extra cert config is needed. ", -1 /* CACHED */)
                             ]))]),
                             _: 1 /* STABLE */
@@ -1820,93 +1824,88 @@ return function render(_ctx, _cache) {
         _createVNode(_component_q_card, { class: "q-pa-lg q-pt-xl nip5-dialog-card" }, {
           default: _withCtx(() => [
             _cache[114] || (_cache[114] = _createElementVNode("div", { class: "text-h6 q-mb-md" }, "Add domain", -1 /* CACHED */)),
-            _createVNode(_component_q_form, {
-              onSubmit: _ctx.saveDomain,
-              class: "q-gutter-md"
-            }, {
-              default: _withCtx(() => [
-                (!_ctx.formDialog.data.id)
-                  ? (_openBlock(), _createBlock(_component_q_select, {
-                      key: 0,
-                      filled: "",
-                      dense: "",
-                      "emit-value": "",
-                      modelValue: _ctx.formDialog.data.wallet,
-                      "onUpdate:modelValue": $event => ((_ctx.formDialog.data.wallet) = $event),
-                      options: _ctx.g.user.walletOptions,
-                      label: "Wallet",
-                      hint: "Payments for this domain will be credited here."
-                    }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"]))
-                  : _createCommentVNode("v-if", true),
-                _createVNode(_component_q_select, {
-                  filled: "",
-                  dense: "",
-                  "emit-value": "",
-                  modelValue: _ctx.formDialog.data.currency,
-                  "onUpdate:modelValue": $event => ((_ctx.formDialog.data.currency) = $event),
-                  options: _ctx.currencyOptions,
-                  label: "Currency",
-                  hint: "Prices are displayed to buyers in this currency."
-                }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"]),
-                (!_ctx.formDialog.data.id)
-                  ? (_openBlock(), _createBlock(_component_q_input, {
-                      key: 1,
-                      filled: "",
-                      dense: "",
-                      modelValue: _ctx.formDialog.data.domain,
-                      "onUpdate:modelValue": $event => ((_ctx.formDialog.data.domain) = $event),
-                      modelModifiers: { trim: true },
-                      label: "Domain",
-                      placeholder: "nostr.com",
-                      hint: "The domain you will serve nostr.json from."
-                    }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]))
-                  : _createCommentVNode("v-if", true),
-                _createVNode(_component_q_input, {
-                  filled: "",
-                  dense: "",
-                  modelValue: _ctx.formDialog.data.cost,
-                  "onUpdate:modelValue": $event => ((_ctx.formDialog.data.cost) = $event),
-                  type: "number",
-                  min: "0",
-                  step: "any",
-                  label: "Base price per year",
-                  hint: "Standard price. You can add premium pricing for short or popular names after creating the domain."
-                }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
-                _createVNode(_component_q_input, {
-                  filled: "",
-                  dense: "",
-                  modelValue: _ctx.formDialog.data.cost_extra.max_years,
-                  "onUpdate:modelValue": $event => ((_ctx.formDialog.data.cost_extra.max_years) = $event),
-                  type: "number",
-                  min: "1",
-                  step: "1",
-                  label: "Maximum years per purchase",
-                  hint: "How long a buyer can register a handle at once."
-                }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
-                _createElementVNode("div", _hoisted_43, [
-                  _createVNode(_component_q_btn, {
-                    unelevated: "",
-                    color: "primary",
-                    disable: _ctx.formDialog.data.wallet == null || _ctx.formDialog.data.currency == null,
-                    type: "submit",
-                    label: "Create domain"
-                  }, null, 8 /* PROPS */, ["disable"]),
-                  _withDirectives((_openBlock(), _createBlock(_component_q_btn, {
-                    flat: "",
-                    color: "grey-7",
-                    class: "q-ml-auto"
-                  }, {
-                    default: _withCtx(() => [...(_cache[113] || (_cache[113] = [
-                      _createTextVNode("Cancel", -1 /* CACHED */)
-                    ]))]),
-                    _: 1 /* STABLE */
-                  })), [
-                    [_directive_close_popup]
-                  ])
+            _createElementVNode("div", _hoisted_43, [
+              (!_ctx.formDialog.data.id)
+                ? (_openBlock(), _createBlock(_component_q_select, {
+                    key: 0,
+                    filled: "",
+                    dense: "",
+                    "emit-value": "",
+                    "map-options": "",
+                    modelValue: _ctx.formDialog.data.wallet,
+                    "onUpdate:modelValue": $event => ((_ctx.formDialog.data.wallet) = $event),
+                    options: _ctx.g.user.walletOptions,
+                    label: "Wallet",
+                    hint: "Payments for this domain will be credited here."
+                  }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"]))
+                : _createCommentVNode("v-if", true),
+              _createVNode(_component_q_select, {
+                filled: "",
+                dense: "",
+                "emit-value": "",
+                modelValue: _ctx.formDialog.data.currency,
+                "onUpdate:modelValue": $event => ((_ctx.formDialog.data.currency) = $event),
+                options: _ctx.currencyOptions,
+                label: "Currency",
+                hint: "Prices are displayed to buyers in this currency."
+              }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"]),
+              (!_ctx.formDialog.data.id)
+                ? (_openBlock(), _createBlock(_component_q_input, {
+                    key: 1,
+                    filled: "",
+                    dense: "",
+                    modelValue: _ctx.formDialog.data.domain,
+                    "onUpdate:modelValue": $event => ((_ctx.formDialog.data.domain) = $event),
+                    modelModifiers: { trim: true },
+                    label: "Domain",
+                    placeholder: "nostr.com",
+                    hint: "The domain you will serve nostr.json from."
+                  }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]))
+                : _createCommentVNode("v-if", true),
+              _createVNode(_component_q_input, {
+                filled: "",
+                dense: "",
+                modelValue: _ctx.formDialog.data.cost,
+                "onUpdate:modelValue": $event => ((_ctx.formDialog.data.cost) = $event),
+                type: "number",
+                min: "0",
+                step: "any",
+                label: "Base price per year",
+                hint: "Standard price. You can add premium pricing for short or popular names after creating the domain."
+              }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
+              _createVNode(_component_q_input, {
+                filled: "",
+                dense: "",
+                modelValue: _ctx.formDialog.data.cost_extra.max_years,
+                "onUpdate:modelValue": $event => ((_ctx.formDialog.data.cost_extra.max_years) = $event),
+                type: "number",
+                min: "1",
+                step: "1",
+                label: "Maximum years per purchase",
+                hint: "How long a buyer can register a handle at once."
+              }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
+              _createElementVNode("div", _hoisted_44, [
+                _createVNode(_component_q_btn, {
+                  unelevated: "",
+                  color: "primary",
+                  disable: _ctx.formDialog.data.wallet == null || _ctx.formDialog.data.currency == null,
+                  onClick: _ctx.saveDomain,
+                  label: "Create domain"
+                }, null, 8 /* PROPS */, ["disable", "onClick"]),
+                _withDirectives((_openBlock(), _createBlock(_component_q_btn, {
+                  flat: "",
+                  color: "grey-7",
+                  class: "q-ml-auto"
+                }, {
+                  default: _withCtx(() => [...(_cache[113] || (_cache[113] = [
+                    _createTextVNode("Cancel", -1 /* CACHED */)
+                  ]))]),
+                  _: 1 /* STABLE */
+                })), [
+                  [_directive_close_popup]
                 ])
-              ]),
-              _: 1 /* STABLE */
-            }, 8 /* PROPS */, ["onSubmit"])
+              ])
+            ])
           ]),
           _: 1 /* STABLE */
         })
@@ -1923,121 +1922,116 @@ return function render(_ctx, _cache) {
       default: _withCtx(() => [
         _createVNode(_component_q_card, { class: "q-pa-lg q-pt-xl nip5-dialog-card" }, {
           default: _withCtx(() => [
-            _createElementVNode("div", _hoisted_44, [
+            _createElementVNode("div", _hoisted_45, [
               (_ctx.addressFormDialog.data.id)
-                ? (_openBlock(), _createElementBlock("span", _hoisted_45, "Edit identity"))
-                : (_openBlock(), _createElementBlock("span", _hoisted_46, "Issue identity manually"))
+                ? (_openBlock(), _createElementBlock("span", _hoisted_46, "Edit identity"))
+                : (_openBlock(), _createElementBlock("span", _hoisted_47, "Issue identity manually"))
             ]),
             _cache[116] || (_cache[116] = _createElementVNode("div", { class: "text-caption text-grey-7 q-mb-md" }, " Use this to create or edit a verified identity without requiring a Lightning payment. ", -1 /* CACHED */)),
-            _createVNode(_component_q_form, {
-              onSubmit: _ctx.saveAddress,
-              class: "q-gutter-md"
-            }, {
-              default: _withCtx(() => [
-                (!_ctx.addressFormDialog.data.id)
-                  ? (_openBlock(), _createBlock(_component_q_select, {
-                      key: 0,
-                      filled: "",
-                      dense: "",
-                      "emit-value": "",
-                      modelValue: _ctx.addressFormDialog.data.domain_id,
-                      "onUpdate:modelValue": $event => ((_ctx.addressFormDialog.data.domain_id) = $event),
-                      options: _ctx.domainOptions,
-                      label: "Domain"
-                    }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"]))
-                  : _createCommentVNode("v-if", true),
-                _createVNode(_component_q_input, {
-                  filled: "",
-                  dense: "",
-                  modelValue: _ctx.addressFormDialog.data.pubkey,
-                  "onUpdate:modelValue": $event => ((_ctx.addressFormDialog.data.pubkey) = $event),
-                  modelModifiers: { trim: true },
-                  label: "Public key",
-                  placeholder: "npub1… or 64-character hex",
-                  hint: "The user's Nostr public key."
-                }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
-                (!_ctx.addressFormDialog.data.id)
-                  ? (_openBlock(), _createBlock(_component_q_input, {
-                      key: 1,
-                      filled: "",
-                      dense: "",
-                      modelValue: _ctx.addressFormDialog.data.local_part,
-                      "onUpdate:modelValue": $event => ((_ctx.addressFormDialog.data.local_part) = $event),
-                      modelModifiers: { trim: true },
-                      label: "Name",
-                      placeholder: "yourname",
-                      hint: "The handle before the @."
-                    }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]))
-                  : _createCommentVNode("v-if", true),
-                _createVNode(_component_q_input, {
-                  filled: "",
-                  dense: "",
-                  modelValue: _ctx.addressFormDialog.data.relay,
-                  "onUpdate:modelValue": $event => ((_ctx.addressFormDialog.data.relay) = $event),
-                  onKeydown: _withKeys(_ctx.addRelayForAddress, ["enter"]),
-                  type: "text",
-                  label: "Relays (optional)",
-                  hint: "Hit enter or + to add each relay URL."
-                }, {
-                  append: _withCtx(() => [
-                    _createVNode(_component_q_btn, {
-                      flat: "",
-                      dense: "",
-                      round: "",
-                      icon: "add",
-                      onClick: _ctx.addRelayForAddress
-                    }, null, 8 /* PROPS */, ["onClick"])
-                  ]),
-                  _: 1 /* STABLE */
-                }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "onKeydown"]),
-                _createElementVNode("div", null, [
-                  (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(_ctx.addressFormDialog.data.extra.relays, (relay) => {
-                    return (_openBlock(), _createBlock(_component_q_chip, {
-                      key: relay,
-                      removable: "",
-                      onRemove: $event => (_ctx.removeRelayForAddress(relay)),
-                      color: "primary",
-                      "text-color": "white"
-                    }, {
-                      default: _withCtx(() => [
-                        _createElementVNode("span", {
-                          textContent: _toDisplayString(relay)
-                        }, null, 8 /* PROPS */, _hoisted_47)
-                      ]),
-                      _: 2 /* DYNAMIC */
-                    }, 1032 /* PROPS, DYNAMIC_SLOTS */, ["onRemove"]))
-                  }), 128 /* KEYED_FRAGMENT */))
-                ]),
-                _createElementVNode("div", _hoisted_48, [
+            _createElementVNode("div", _hoisted_48, [
+              (!_ctx.addressFormDialog.data.id)
+                ? (_openBlock(), _createBlock(_component_q_select, {
+                    key: 0,
+                    filled: "",
+                    dense: "",
+                    "emit-value": "",
+                    "map-options": "",
+                    modelValue: _ctx.addressFormDialog.data.domain_id,
+                    "onUpdate:modelValue": $event => ((_ctx.addressFormDialog.data.domain_id) = $event),
+                    options: _ctx.domainOptions,
+                    label: "Domain"
+                  }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"]))
+                : _createCommentVNode("v-if", true),
+              _createVNode(_component_q_input, {
+                filled: "",
+                dense: "",
+                modelValue: _ctx.addressFormDialog.data.pubkey,
+                "onUpdate:modelValue": $event => ((_ctx.addressFormDialog.data.pubkey) = $event),
+                modelModifiers: { trim: true },
+                label: "Public key",
+                placeholder: "npub1… or 64-character hex",
+                hint: "The user's Nostr public key."
+              }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
+              (!_ctx.addressFormDialog.data.id)
+                ? (_openBlock(), _createBlock(_component_q_input, {
+                    key: 1,
+                    filled: "",
+                    dense: "",
+                    modelValue: _ctx.addressFormDialog.data.local_part,
+                    "onUpdate:modelValue": $event => ((_ctx.addressFormDialog.data.local_part) = $event),
+                    modelModifiers: { trim: true },
+                    label: "Name",
+                    placeholder: "yourname",
+                    hint: "The handle before the @."
+                  }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]))
+                : _createCommentVNode("v-if", true),
+              _createVNode(_component_q_input, {
+                filled: "",
+                dense: "",
+                modelValue: _ctx.addressFormDialog.data.relay,
+                "onUpdate:modelValue": $event => ((_ctx.addressFormDialog.data.relay) = $event),
+                onKeydown: _withKeys(_ctx.addRelayForAddress, ["enter"]),
+                type: "text",
+                label: "Relays (optional)",
+                hint: "Hit enter or + to add each relay URL."
+              }, {
+                append: _withCtx(() => [
                   _createVNode(_component_q_btn, {
-                    unelevated: "",
+                    flat: "",
+                    dense: "",
+                    round: "",
+                    icon: "add",
+                    onClick: _ctx.addRelayForAddress
+                  }, null, 8 /* PROPS */, ["onClick"])
+                ]),
+                _: 1 /* STABLE */
+              }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "onKeydown"]),
+              _createElementVNode("div", null, [
+                (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(_ctx.addressFormDialog.data.extra.relays, (relay) => {
+                  return (_openBlock(), _createBlock(_component_q_chip, {
+                    key: relay,
+                    removable: "",
+                    onRemove: $event => (_ctx.removeRelayForAddress(relay)),
                     color: "primary",
-                    disable: _ctx.addressFormDialog.data.domain_id == null || _ctx.addressFormDialog.data.pubkey == null || _ctx.addressFormDialog.data.local_part == null,
-                    type: "submit"
+                    "text-color": "white"
                   }, {
                     default: _withCtx(() => [
-                      (!_ctx.addressFormDialog.data.id)
-                        ? (_openBlock(), _createElementBlock("span", _hoisted_49, "Create identity"))
-                        : (_openBlock(), _createElementBlock("span", _hoisted_50, "Update identity"))
+                      _createElementVNode("span", {
+                        textContent: _toDisplayString(relay)
+                      }, null, 8 /* PROPS */, _hoisted_49)
                     ]),
-                    _: 1 /* STABLE */
-                  }, 8 /* PROPS */, ["disable"]),
-                  _withDirectives((_openBlock(), _createBlock(_component_q_btn, {
-                    flat: "",
-                    color: "grey-7",
-                    class: "q-ml-auto"
-                  }, {
-                    default: _withCtx(() => [...(_cache[115] || (_cache[115] = [
-                      _createTextVNode("Cancel", -1 /* CACHED */)
-                    ]))]),
-                    _: 1 /* STABLE */
-                  })), [
-                    [_directive_close_popup]
-                  ])
-                ])
+                    _: 2 /* DYNAMIC */
+                  }, 1032 /* PROPS, DYNAMIC_SLOTS */, ["onRemove"]))
+                }), 128 /* KEYED_FRAGMENT */))
               ]),
-              _: 1 /* STABLE */
-            }, 8 /* PROPS */, ["onSubmit"])
+              _createElementVNode("div", _hoisted_50, [
+                _createVNode(_component_q_btn, {
+                  unelevated: "",
+                  color: "primary",
+                  disable: _ctx.addressFormDialog.data.domain_id == null || _ctx.addressFormDialog.data.pubkey == null || _ctx.addressFormDialog.data.local_part == null,
+                  onClick: _ctx.saveAddress
+                }, {
+                  default: _withCtx(() => [
+                    (!_ctx.addressFormDialog.data.id)
+                      ? (_openBlock(), _createElementBlock("span", _hoisted_51, "Create identity"))
+                      : (_openBlock(), _createElementBlock("span", _hoisted_52, "Update identity"))
+                  ]),
+                  _: 1 /* STABLE */
+                }, 8 /* PROPS */, ["disable", "onClick"]),
+                _withDirectives((_openBlock(), _createBlock(_component_q_btn, {
+                  flat: "",
+                  color: "grey-7",
+                  class: "q-ml-auto"
+                }, {
+                  default: _withCtx(() => [...(_cache[115] || (_cache[115] = [
+                    _createTextVNode("Cancel", -1 /* CACHED */)
+                  ]))]),
+                  _: 1 /* STABLE */
+                })), [
+                  [_directive_close_popup]
+                ])
+              ])
+            ])
           ]),
           _: 1 /* STABLE */
         })
@@ -2053,7 +2047,7 @@ return function render(_ctx, _cache) {
       default: _withCtx(() => [
         _createVNode(_component_q_card, { class: "q-pa-lg q-pt-xl nip5-dialog-card" }, {
           default: _withCtx(() => [
-            _createElementVNode("div", _hoisted_51, [
+            _createElementVNode("div", _hoisted_53, [
               _createVNode(_component_q_icon, {
                 name: "list_alt",
                 size: "sm",
@@ -2062,153 +2056,147 @@ return function render(_ctx, _cache) {
               _cache[117] || (_cache[117] = _createElementVNode("div", { class: "text-h6" }, "Bulk add identifiers", -1 /* CACHED */))
             ]),
             _cache[125] || (_cache[125] = _createElementVNode("div", { class: "text-caption text-grey-7 q-mb-md" }, " Assign a batch of names to a popularity tier. Tiers drive the popularity-pricing rules you configure per domain. ", -1 /* CACHED */)),
-            _createVNode(_component_q_form, {
-              onSubmit: _ctx.addDomainRanking,
-              class: "q-gutter-md"
-            }, {
-              default: _withCtx(() => [
-                _createCommentVNode(" Step 1: pick tier "),
-                _createElementVNode("div", null, [
-                  _cache[118] || (_cache[118] = _createElementVNode("div", { class: "text-caption text-weight-medium q-mb-xs" }, " 1. Pick a tier ", -1 /* CACHED */)),
-                  _createVNode(_component_q_select, {
-                    filled: "",
+            _createElementVNode("div", _hoisted_54, [
+              _createCommentVNode(" Step 1: pick tier "),
+              _createElementVNode("div", null, [
+                _cache[118] || (_cache[118] = _createElementVNode("div", { class: "text-caption text-weight-medium q-mb-xs" }, " 1. Pick a tier ", -1 /* CACHED */)),
+                _createVNode(_component_q_select, {
+                  filled: "",
+                  dense: "",
+                  "emit-value": "",
+                  "map-options": "",
+                  modelValue: _ctx.rankingFormDialog.data.bucket,
+                  "onUpdate:modelValue": $event => ((_ctx.rankingFormDialog.data.bucket) = $event),
+                  options: _ctx.domainRankingAllOptions,
+                  label: "Ranking tier",
+                  hint: "Identifiers below get this tier. Used by popularity-based pricing."
+                }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"])
+              ]),
+              _createCommentVNode(" Step 2: paste identifiers "),
+              _createElementVNode("div", null, [
+                _createElementVNode("div", _hoisted_55, [
+                  _cache[119] || (_cache[119] = _createElementVNode("div", { class: "col text-caption text-weight-medium" }, " 2. Paste identifiers ", -1 /* CACHED */)),
+                  _createVNode(_component_q_btn, {
+                    flat: "",
                     dense: "",
-                    "emit-value": "",
-                    "map-options": "",
-                    modelValue: _ctx.rankingFormDialog.data.bucket,
-                    "onUpdate:modelValue": $event => ((_ctx.rankingFormDialog.data.bucket) = $event),
-                    options: _ctx.domainRankingAllOptions,
-                    label: "Ranking tier",
-                    hint: "Identifiers below get this tier. Used by popularity-based pricing."
-                  }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"])
-                ]),
-                _createCommentVNode(" Step 2: paste identifiers "),
-                _createElementVNode("div", null, [
-                  _createElementVNode("div", _hoisted_52, [
-                    _cache[119] || (_cache[119] = _createElementVNode("div", { class: "col text-caption text-weight-medium" }, " 2. Paste identifiers ", -1 /* CACHED */)),
-                    _createVNode(_component_q_btn, {
-                      flat: "",
-                      dense: "",
-                      size: "sm",
-                      color: "grey-7",
-                      icon: "content_paste",
-                      label: "Paste",
-                      onClick: _ctx.pasteBulkIdentifiers
-                    }, null, 8 /* PROPS */, ["onClick"]),
-                    (_ctx.rankingFormDialog.data.identifiers)
-                      ? (_openBlock(), _createBlock(_component_q_btn, {
-                          key: 0,
-                          flat: "",
-                          dense: "",
-                          size: "sm",
-                          color: "grey-7",
-                          icon: "clear",
-                          label: "Clear",
-                          onClick: _ctx.clearBulkIdentifiers
-                        }, null, 8 /* PROPS */, ["onClick"]))
-                      : _createCommentVNode("v-if", true)
-                  ]),
-                  _createVNode(_component_q_input, {
-                    filled: "",
-                    dense: "",
-                    type: "textarea",
-                    rows: "8",
-                    modelValue: _ctx.rankingFormDialog.data.identifiers,
-                    "onUpdate:modelValue": $event => ((_ctx.rankingFormDialog.data.identifiers) = $event),
-                    placeholder: "alice\nbob\nsatoshi",
-                    hint: "One identifier per line. Case-insensitive; duplicates are removed."
-                  }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
+                    size: "sm",
+                    color: "grey-7",
+                    icon: "content_paste",
+                    label: "Paste",
+                    onClick: _ctx.pasteBulkIdentifiers
+                  }, null, 8 /* PROPS */, ["onClick"]),
                   (_ctx.rankingFormDialog.data.identifiers)
-                    ? (_openBlock(), _createElementBlock("div", _hoisted_53, [
-                        _createElementVNode("div", _hoisted_54, [
-                          _createVNode(_component_q_chip, {
-                            dense: "",
-                            outline: "",
-                            icon: "numbers"
-                          }, {
-                            default: _withCtx(() => [
-                              _createElementVNode("span", {
-                                textContent: _toDisplayString(_ctx.bulkIdentifierStats.unique + ' unique')
-                              }, null, 8 /* PROPS */, _hoisted_55)
-                            ]),
-                            _: 1 /* STABLE */
-                          })
-                        ]),
-                        (_ctx.bulkIdentifierStats.duplicates > 0)
-                          ? (_openBlock(), _createElementBlock("div", _hoisted_56, [
-                              _createVNode(_component_q_chip, {
-                                dense: "",
-                                outline: "",
-                                color: "warning",
-                                icon: "content_copy"
-                              }, {
-                                default: _withCtx(() => [
-                                  _createElementVNode("span", {
-                                    textContent: _toDisplayString(_ctx.bulkIdentifierStats.duplicates + ' duplicate' + (_ctx.bulkIdentifierStats.duplicates === 1 ? '' : 's') + ' ignored')
-                                  }, null, 8 /* PROPS */, _hoisted_57)
-                                ]),
-                                _: 1 /* STABLE */
-                              })
-                            ]))
-                          : _createCommentVNode("v-if", true)
-                      ]))
+                    ? (_openBlock(), _createBlock(_component_q_btn, {
+                        key: 0,
+                        flat: "",
+                        dense: "",
+                        size: "sm",
+                        color: "grey-7",
+                        icon: "clear",
+                        label: "Clear",
+                        onClick: _ctx.clearBulkIdentifiers
+                      }, null, 8 /* PROPS */, ["onClick"]))
                     : _createCommentVNode("v-if", true)
                 ]),
-                (_ctx.bulkIdentifierStats.unique > 0)
-                  ? (_openBlock(), _createBlock(_component_q_banner, {
-                      key: 0,
-                      rounded: "",
-                      dense: "",
-                      class: "nip5-banner-warning"
-                    }, {
-                      avatar: _withCtx(() => [
-                        _createVNode(_component_q_icon, { name: "warning" })
+                _createVNode(_component_q_input, {
+                  filled: "",
+                  dense: "",
+                  type: "textarea",
+                  rows: "8",
+                  modelValue: _ctx.rankingFormDialog.data.identifiers,
+                  "onUpdate:modelValue": $event => ((_ctx.rankingFormDialog.data.identifiers) = $event),
+                  placeholder: "alice\nbob\nsatoshi",
+                  hint: "One identifier per line. Case-insensitive; duplicates are removed."
+                }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
+                (_ctx.rankingFormDialog.data.identifiers)
+                  ? (_openBlock(), _createElementBlock("div", _hoisted_56, [
+                      _createElementVNode("div", _hoisted_57, [
+                        _createVNode(_component_q_chip, {
+                          dense: "",
+                          outline: "",
+                          icon: "numbers"
+                        }, {
+                          default: _withCtx(() => [
+                            _createElementVNode("span", {
+                              textContent: _toDisplayString(_ctx.bulkIdentifierStats.unique + ' unique')
+                            }, null, 8 /* PROPS */, _hoisted_58)
+                          ]),
+                          _: 1 /* STABLE */
+                        })
                       ]),
-                      default: _withCtx(() => [
-                        _createElementVNode("div", _hoisted_58, [
-                          _cache[120] || (_cache[120] = _createTextVNode(" This will set ", -1 /* CACHED */)),
-                          _createElementVNode("strong", {
-                            textContent: _toDisplayString(_ctx.bulkIdentifierStats.unique)
-                          }, null, 8 /* PROPS */, _hoisted_59),
-                          _cache[121] || (_cache[121] = _createTextVNode(" identifier", -1 /* CACHED */)),
-                          _createElementVNode("span", {
-                            textContent: _toDisplayString(_ctx.bulkIdentifierStats.unique === 1 ? '' : 's')
-                          }, null, 8 /* PROPS */, _hoisted_60),
-                          _cache[122] || (_cache[122] = _createTextVNode(" to tier ", -1 /* CACHED */)),
-                          _createElementVNode("strong", {
-                            textContent: _toDisplayString(_ctx.rankLabel(_ctx.rankingFormDialog.data.bucket))
-                          }, null, 8 /* PROPS */, _hoisted_61),
-                          _cache[123] || (_cache[123] = _createTextVNode(", overwriting any existing assignment for them. ", -1 /* CACHED */))
-                        ])
-                      ]),
-                      _: 1 /* STABLE */
-                    }))
-                  : _createCommentVNode("v-if", true),
-                _createElementVNode("div", _hoisted_62, [
-                  _createVNode(_component_q_btn, {
-                    unelevated: "",
-                    color: "primary",
-                    type: "submit",
-                    icon: "save",
-                    label: "Save tier",
-                    disable: !_ctx.bulkIdentifierStats.unique
-                  }, null, 8 /* PROPS */, ["disable"]),
-                  _withDirectives((_openBlock(), _createBlock(_component_q_btn, {
-                    flat: "",
-                    color: "grey-7",
-                    class: "q-ml-auto"
-                  }, {
-                    default: _withCtx(() => [...(_cache[124] || (_cache[124] = [
-                      _createTextVNode("Cancel", -1 /* CACHED */)
-                    ]))]),
-                    _: 1 /* STABLE */
-                  })), [
-                    [_directive_close_popup]
-                  ])
-                ])
+                      (_ctx.bulkIdentifierStats.duplicates > 0)
+                        ? (_openBlock(), _createElementBlock("div", _hoisted_59, [
+                            _createVNode(_component_q_chip, {
+                              dense: "",
+                              outline: "",
+                              color: "warning",
+                              icon: "content_copy"
+                            }, {
+                              default: _withCtx(() => [
+                                _createElementVNode("span", {
+                                  textContent: _toDisplayString(_ctx.bulkIdentifierStats.duplicates + ' duplicate' + (_ctx.bulkIdentifierStats.duplicates === 1 ? '' : 's') + ' ignored')
+                                }, null, 8 /* PROPS */, _hoisted_60)
+                              ]),
+                              _: 1 /* STABLE */
+                            })
+                          ]))
+                        : _createCommentVNode("v-if", true)
+                    ]))
+                  : _createCommentVNode("v-if", true)
               ]),
-              _: 1 /* STABLE */
-            }, 8 /* PROPS */, ["onSubmit"])
+              (_ctx.bulkIdentifierStats.unique > 0)
+                ? (_openBlock(), _createBlock(_component_q_banner, {
+                    key: 0,
+                    rounded: "",
+                    dense: "",
+                    class: "nip5-banner-warning"
+                  }, {
+                    avatar: _withCtx(() => [
+                      _createVNode(_component_q_icon, { name: "warning" })
+                    ]),
+                    default: _withCtx(() => [
+                      _createElementVNode("div", _hoisted_61, [
+                        _cache[120] || (_cache[120] = _createTextVNode(" This will set ", -1 /* CACHED */)),
+                        _createElementVNode("strong", {
+                          textContent: _toDisplayString(_ctx.bulkIdentifierStats.unique)
+                        }, null, 8 /* PROPS */, _hoisted_62),
+                        _cache[121] || (_cache[121] = _createTextVNode(" identifier", -1 /* CACHED */)),
+                        _createElementVNode("span", {
+                          textContent: _toDisplayString(_ctx.bulkIdentifierStats.unique === 1 ? '' : 's')
+                        }, null, 8 /* PROPS */, _hoisted_63),
+                        _cache[122] || (_cache[122] = _createTextVNode(" to tier ", -1 /* CACHED */)),
+                        _createElementVNode("strong", {
+                          textContent: _toDisplayString(_ctx.rankLabel(_ctx.rankingFormDialog.data.bucket))
+                        }, null, 8 /* PROPS */, _hoisted_64),
+                        _cache[123] || (_cache[123] = _createTextVNode(", keeping any higher priority tier already assigned. ", -1 /* CACHED */))
+                      ])
+                    ]),
+                    _: 1 /* STABLE */
+                  }))
+                : _createCommentVNode("v-if", true),
+              _createElementVNode("div", _hoisted_65, [
+                _createVNode(_component_q_btn, {
+                  unelevated: "",
+                  color: "primary",
+                  onClick: _ctx.addDomainRanking,
+                  icon: "save",
+                  label: "Save tier",
+                  disable: !_ctx.bulkIdentifierStats.unique
+                }, null, 8 /* PROPS */, ["onClick", "disable"]),
+                _withDirectives((_openBlock(), _createBlock(_component_q_btn, {
+                  flat: "",
+                  color: "grey-7",
+                  class: "q-ml-auto"
+                }, {
+                  default: _withCtx(() => [...(_cache[124] || (_cache[124] = [
+                    _createTextVNode("Cancel", -1 /* CACHED */)
+                  ]))]),
+                  _: 1 /* STABLE */
+                })), [
+                  [_directive_close_popup]
+                ])
+              ])
+            ])
           ]),
           _: 1 /* STABLE */
         })
@@ -2224,7 +2212,7 @@ return function render(_ctx, _cache) {
       default: _withCtx(() => [
         _createVNode(_component_q_card, { class: "q-pa-lg q-pt-xl nip5-dialog-card" }, {
           default: _withCtx(() => [
-            _createElementVNode("div", _hoisted_63, [
+            _createElementVNode("div", _hoisted_66, [
               _createVNode(_component_q_icon, {
                 name: "search",
                 size: "sm",
@@ -2233,157 +2221,158 @@ return function render(_ctx, _cache) {
               _cache[126] || (_cache[126] = _createElementVNode("div", { class: "text-h6" }, "Manage identifier ranking", -1 /* CACHED */))
             ]),
             _cache[134] || (_cache[134] = _createElementVNode("div", { class: "text-caption text-grey-7 q-mb-md" }, " Look up one identifier to see which popularity tier it belongs to, and move it to a different tier if needed. ", -1 /* CACHED */)),
-            _createVNode(_component_q_form, {
-              onSubmit: _withModifiers(_ctx.searchIdentifier, ["prevent"]),
-              class: "q-gutter-md"
-            }, {
-              default: _withCtx(() => [
-                _createElementVNode("div", _hoisted_64, [
-                  _createElementVNode("div", _hoisted_65, [
-                    _createVNode(_component_q_input, {
-                      filled: "",
-                      dense: "",
-                      autofocus: "",
-                      modelValue: _ctx.identifierFormDialog.data.searchText,
-                      "onUpdate:modelValue": $event => ((_ctx.identifierFormDialog.data.searchText) = $event),
-                      modelModifiers: { trim: true },
-                      label: "Identifier",
-                      placeholder: "e.g. alice",
-                      hint: "Exact name, case-insensitive",
-                      onKeydown: _withKeys(_withModifiers(_ctx.searchIdentifier, ["prevent"]), ["enter"])
-                    }, {
-                      prepend: _withCtx(() => [
-                        _createVNode(_component_q_icon, { name: "alternate_email" })
-                      ]),
-                      _: 1 /* STABLE */
-                    }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "onKeydown"])
-                  ]),
-                  _createElementVNode("div", _hoisted_66, [
-                    _createVNode(_component_q_btn, {
-                      onClick: _ctx.searchIdentifier,
-                      type: "submit",
-                      unelevated: "",
-                      color: "primary",
-                      icon: "search",
-                      label: "Look up",
-                      loading: _ctx.identifierFormDialog.searching,
-                      disable: !_ctx.identifierFormDialog.data.searchText
-                    }, null, 8 /* PROPS */, ["onClick", "loading", "disable"])
-                  ])
+            _createElementVNode("div", _hoisted_67, [
+              _createElementVNode("div", _hoisted_68, [
+                _createElementVNode("div", _hoisted_69, [
+                  _createVNode(_component_q_input, {
+                    filled: "",
+                    dense: "",
+                    autofocus: "",
+                    modelValue: _ctx.identifierFormDialog.data.searchText,
+                    "onUpdate:modelValue": $event => ((_ctx.identifierFormDialog.data.searchText) = $event),
+                    modelModifiers: { trim: true },
+                    label: "Identifier",
+                    placeholder: "e.g. alice",
+                    hint: "Exact name, case-insensitive",
+                    onKeydown: _withKeys(_withModifiers(_ctx.searchIdentifier, ["prevent"]), ["enter"])
+                  }, {
+                    prepend: _withCtx(() => [
+                      _createVNode(_component_q_icon, { name: "alternate_email" })
+                    ]),
+                    _: 1 /* STABLE */
+                  }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "onKeydown"])
                 ]),
-                _createCommentVNode(" Idle state "),
-                (!_ctx.identifierFormDialog.searched && !_ctx.identifierFormDialog.searching)
-                  ? (_openBlock(), _createElementBlock("div", _hoisted_67, [
+                _createElementVNode("div", _hoisted_70, [
+                  _createVNode(_component_q_btn, {
+                    onClick: _ctx.searchIdentifier,
+                    unelevated: "",
+                    color: "primary",
+                    icon: "search",
+                    label: "Look up",
+                    loading: _ctx.identifierFormDialog.searching,
+                    disable: !_ctx.identifierFormDialog.data.searchText
+                  }, {
+                    loading: _withCtx(() => [
                       _createVNode(_component_q_icon, {
-                        name: "search",
-                        size: "32px",
-                        color: "grey-5"
-                      }),
-                      _cache[127] || (_cache[127] = _createElementVNode("div", { class: "text-subtitle2 q-mt-sm" }, "Look up an identifier", -1 /* CACHED */)),
-                      _cache[128] || (_cache[128] = _createElementVNode("div", { class: "text-caption text-grey-7" }, " Type a name above and press Enter to see its current tier. ", -1 /* CACHED */))
-                    ]))
-                  : _createCommentVNode("v-if", true),
-                _createCommentVNode(" Not found state "),
-                (_ctx.identifierFormDialog.notFound)
-                  ? (_openBlock(), _createBlock(_component_q_banner, {
-                      key: 1,
-                      rounded: "",
-                      dense: "",
-                      class: "nip5-banner-warning"
-                    }, {
-                      avatar: _withCtx(() => [
-                        _createVNode(_component_q_icon, { name: "search_off" })
-                      ]),
-                      default: _withCtx(() => [
-                        _createElementVNode("div", _hoisted_68, [
-                          _cache[129] || (_cache[129] = _createTextVNode(" No identifier matches ", -1 /* CACHED */)),
-                          _createElementVNode("strong", {
-                            class: "text-monospace",
-                            textContent: _toDisplayString('"' + _ctx.identifierFormDialog.data.searchText + '"')
-                          }, null, 8 /* PROPS */, _hoisted_69),
-                          _cache[130] || (_cache[130] = _createTextVNode(". Add it via ", -1 /* CACHED */)),
-                          _cache[131] || (_cache[131] = _createElementVNode("em", null, "Bulk add identifiers", -1 /* CACHED */)),
-                          _cache[132] || (_cache[132] = _createTextVNode(" or try a different spelling. ", -1 /* CACHED */))
-                        ])
-                      ]),
-                      _: 1 /* STABLE */
-                    }))
-                  : _createCommentVNode("v-if", true),
-                _createCommentVNode(" Found state "),
-                (_ctx.identifierFormDialog.data.identifier)
-                  ? (_openBlock(), _createBlock(_component_q_card, {
-                      key: 2,
-                      flat: "",
-                      bordered: "",
-                      class: "nip5-surface-soft q-pa-md"
-                    }, {
-                      default: _withCtx(() => [
-                        _createElementVNode("div", _hoisted_70, [
-                          _createVNode(_component_q_icon, {
-                            name: "check_circle",
-                            color: "positive",
-                            class: "q-mr-sm"
-                          }),
-                          _createElementVNode("div", _hoisted_71, [
-                            _createElementVNode("div", {
-                              class: "text-monospace text-body1",
-                              textContent: _toDisplayString(_ctx.identifierFormDialog.data.identifier.name)
-                            }, null, 8 /* PROPS */, _hoisted_72),
-                            _createElementVNode("div", _hoisted_73, [
-                              _cache[133] || (_cache[133] = _createTextVNode(" Currently in tier ", -1 /* CACHED */)),
-                              _createElementVNode("strong", {
-                                textContent: _toDisplayString(_ctx.rankLabel(_ctx.identifierFormDialog.originalRank))
-                              }, null, 8 /* PROPS */, _hoisted_74)
-                            ])
-                          ])
-                        ]),
-                        _createVNode(_component_q_select, {
-                          filled: "",
-                          dense: "",
-                          "emit-value": "",
-                          "map-options": "",
-                          modelValue: _ctx.identifierFormDialog.data.identifier.rank,
-                          "onUpdate:modelValue": $event => ((_ctx.identifierFormDialog.data.identifier.rank) = $event),
-                          options: _ctx.domainRankingAllOptions,
-                          label: "Move to tier",
-                          hint: "Changing the tier affects popularity-based pricing on every domain."
-                        }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"]),
-                        _createElementVNode("div", _hoisted_75, [
-                          _createVNode(_component_q_btn, {
-                            onClick: _ctx.updateIdentifier,
-                            unelevated: "",
-                            color: "primary",
-                            icon: "save",
-                            label: "Save new tier",
-                            disable: _ctx.identifierFormDialog.data.identifier.rank === _ctx.identifierFormDialog.originalRank
-                          }, null, 8 /* PROPS */, ["onClick", "disable"]),
-                          _createVNode(_component_q_space),
-                          _createVNode(_component_q_btn, {
-                            flat: "",
-                            color: "grey-7",
-                            icon: "restart_alt",
-                            label: "Reset",
-                            disable: _ctx.identifierFormDialog.data.identifier.rank === _ctx.identifierFormDialog.originalRank,
-                            onClick: $event => (_ctx.identifierFormDialog.data.identifier.rank = _ctx.identifierFormDialog.originalRank)
-                          }, null, 8 /* PROPS */, ["disable", "onClick"])
-                        ])
-                      ]),
-                      _: 1 /* STABLE */
-                    }))
-                  : _createCommentVNode("v-if", true),
-                _createElementVNode("div", _hoisted_76, [
-                  _createVNode(_component_q_space),
-                  _withDirectives(_createVNode(_component_q_btn, {
-                    flat: "",
-                    color: "grey-7",
-                    label: "Close"
-                  }, null, 512 /* NEED_PATCH */), [
-                    [_directive_close_popup]
-                  ])
+                        name: "sync",
+                        class: "rotating"
+                      })
+                    ]),
+                    _: 1 /* STABLE */
+                  }, 8 /* PROPS */, ["onClick", "loading", "disable"])
                 ])
               ]),
-              _: 1 /* STABLE */
-            }, 8 /* PROPS */, ["onSubmit"])
+              _createCommentVNode(" Idle state "),
+              (!_ctx.identifierFormDialog.searched && !_ctx.identifierFormDialog.searching)
+                ? (_openBlock(), _createElementBlock("div", _hoisted_71, [
+                    _createVNode(_component_q_icon, {
+                      name: "search",
+                      size: "32px",
+                      color: "grey-5"
+                    }),
+                    _cache[127] || (_cache[127] = _createElementVNode("div", { class: "text-subtitle2 q-mt-sm" }, "Look up an identifier", -1 /* CACHED */)),
+                    _cache[128] || (_cache[128] = _createElementVNode("div", { class: "text-caption text-grey-7" }, " Type a name above and press Enter to see its current tier. ", -1 /* CACHED */))
+                  ]))
+                : _createCommentVNode("v-if", true),
+              _createCommentVNode(" Not found state "),
+              (_ctx.identifierFormDialog.notFound)
+                ? (_openBlock(), _createBlock(_component_q_banner, {
+                    key: 1,
+                    rounded: "",
+                    dense: "",
+                    class: "nip5-banner-warning"
+                  }, {
+                    avatar: _withCtx(() => [
+                      _createVNode(_component_q_icon, { name: "search_off" })
+                    ]),
+                    default: _withCtx(() => [
+                      _createElementVNode("div", _hoisted_72, [
+                        _cache[129] || (_cache[129] = _createTextVNode(" No identifier matches ", -1 /* CACHED */)),
+                        _createElementVNode("strong", {
+                          class: "text-monospace",
+                          textContent: _toDisplayString('"' + _ctx.identifierFormDialog.data.searchText + '"')
+                        }, null, 8 /* PROPS */, _hoisted_73),
+                        _cache[130] || (_cache[130] = _createTextVNode(". Add it via ", -1 /* CACHED */)),
+                        _cache[131] || (_cache[131] = _createElementVNode("em", null, "Bulk add identifiers", -1 /* CACHED */)),
+                        _cache[132] || (_cache[132] = _createTextVNode(" or try a different spelling. ", -1 /* CACHED */))
+                      ])
+                    ]),
+                    _: 1 /* STABLE */
+                  }))
+                : _createCommentVNode("v-if", true),
+              _createCommentVNode(" Found state "),
+              (_ctx.identifierFormDialog.data.identifier)
+                ? (_openBlock(), _createBlock(_component_q_card, {
+                    key: 2,
+                    flat: "",
+                    bordered: "",
+                    class: "nip5-surface-soft q-pa-md"
+                  }, {
+                    default: _withCtx(() => [
+                      _createElementVNode("div", _hoisted_74, [
+                        _createVNode(_component_q_icon, {
+                          name: "check_circle",
+                          color: "positive",
+                          class: "q-mr-sm"
+                        }),
+                        _createElementVNode("div", _hoisted_75, [
+                          _createElementVNode("div", {
+                            class: "text-monospace text-body1",
+                            textContent: _toDisplayString(_ctx.identifierFormDialog.data.identifier.name)
+                          }, null, 8 /* PROPS */, _hoisted_76),
+                          _createElementVNode("div", _hoisted_77, [
+                            _cache[133] || (_cache[133] = _createTextVNode(" Currently in tier ", -1 /* CACHED */)),
+                            _createElementVNode("strong", {
+                              textContent: _toDisplayString(_ctx.rankLabel(_ctx.identifierFormDialog.originalRank))
+                            }, null, 8 /* PROPS */, _hoisted_78)
+                          ])
+                        ])
+                      ]),
+                      _createVNode(_component_q_select, {
+                        filled: "",
+                        dense: "",
+                        "emit-value": "",
+                        "map-options": "",
+                        modelValue: _ctx.identifierFormDialog.data.identifier.rank,
+                        "onUpdate:modelValue": $event => ((_ctx.identifierFormDialog.data.identifier.rank) = $event),
+                        options: _ctx.domainRankingAllOptions,
+                        label: "Move to tier",
+                        hint: "Changing the tier affects popularity-based pricing on every domain."
+                      }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"]),
+                      _createElementVNode("div", _hoisted_79, [
+                        _createVNode(_component_q_btn, {
+                          onClick: _ctx.updateIdentifier,
+                          unelevated: "",
+                          color: "primary",
+                          icon: "save",
+                          label: "Save new tier",
+                          disable: _ctx.identifierFormDialog.data.identifier.rank === _ctx.identifierFormDialog.originalRank
+                        }, null, 8 /* PROPS */, ["onClick", "disable"]),
+                        _createVNode(_component_q_space),
+                        _createVNode(_component_q_btn, {
+                          flat: "",
+                          color: "grey-7",
+                          icon: "restart_alt",
+                          label: "Reset",
+                          disable: _ctx.identifierFormDialog.data.identifier.rank === _ctx.identifierFormDialog.originalRank,
+                          onClick: $event => (_ctx.identifierFormDialog.data.identifier.rank = _ctx.identifierFormDialog.originalRank)
+                        }, null, 8 /* PROPS */, ["disable", "onClick"])
+                      ])
+                    ]),
+                    _: 1 /* STABLE */
+                  }))
+                : _createCommentVNode("v-if", true),
+              _createElementVNode("div", _hoisted_80, [
+                _createVNode(_component_q_space),
+                _withDirectives(_createVNode(_component_q_btn, {
+                  flat: "",
+                  color: "grey-7",
+                  label: "Close"
+                }, null, 512 /* NEED_PATCH */), [
+                  [_directive_close_popup]
+                ])
+              ])
+            ])
           ]),
           _: 1 /* STABLE */
         })
@@ -2404,7 +2393,7 @@ return function render(_ctx, _cache) {
               class: "q-pa-lg q-pt-xl nip5-dialog-card"
             }, {
               default: _withCtx(() => [
-                _createElementVNode("div", _hoisted_77, [
+                _createElementVNode("div", _hoisted_81, [
                   _createVNode(_component_q_icon, {
                     name: "settings",
                     size: "sm",
@@ -2413,302 +2402,296 @@ return function render(_ctx, _cache) {
                   _cache[135] || (_cache[135] = _createElementVNode("div", { class: "text-h6" }, "Extension settings", -1 /* CACHED */))
                 ]),
                 _cache[141] || (_cache[141] = _createElementVNode("div", { class: "text-caption text-grey-7 q-mb-md" }, " Global settings that apply across every domain in this extension. ", -1 /* CACHED */)),
-                _createVNode(_component_q_form, {
-                  onSubmit: _ctx.updateSettings,
-                  class: "q-gutter-md"
-                }, {
-                  default: _withCtx(() => [
-                    _createVNode(_component_q_expansion_item, {
-                      "default-opened": "",
-                      icon: "trending_up",
-                      label: "Popularity ranking (Cloudflare)",
-                      "header-class": "text-weight-medium"
-                    }, {
-                      header: _withCtx(() => [
-                        _createVNode(_component_q_item_section, { avatar: "" }, {
-                          default: _withCtx(() => [
-                            _createVNode(_component_q_icon, { name: "trending_up" })
-                          ]),
-                          _: 1 /* STABLE */
-                        }),
-                        _createVNode(_component_q_item_section, null, {
-                          default: _withCtx(() => [
-                            _createVNode(_component_q_item_label, { class: "text-weight-medium" }, {
-                              default: _withCtx(() => [...(_cache[136] || (_cache[136] = [
-                                _createTextVNode(" Popularity ranking (Cloudflare) ", -1 /* CACHED */)
-                              ]))]),
-                              _: 1 /* STABLE */
-                            })
-                          ]),
-                          _: 1 /* STABLE */
-                        }),
-                        _createVNode(_component_q_item_section, { side: "" }, {
-                          default: _withCtx(() => [
-                            _createVNode(_component_q_chip, {
-                              dense: "",
-                              outline: !_ctx.cloudflareConfigured,
-                              color: _ctx.cloudflareConfigured ? 'positive' : undefined,
-                              "text-color": _ctx.cloudflareConfigured ? 'white' : undefined,
-                              icon: _ctx.cloudflareConfigured ? 'check' : 'remove'
-                            }, {
-                              default: _withCtx(() => [
-                                _createElementVNode("span", {
-                                  textContent: _toDisplayString(_ctx.cloudflareConfigured ? 'Configured' : 'Not set')
-                                }, null, 8 /* PROPS */, _hoisted_78)
-                              ]),
-                              _: 1 /* STABLE */
-                            }, 8 /* PROPS */, ["outline", "color", "text-color", "icon"])
-                          ]),
-                          _: 1 /* STABLE */
-                        })
-                      ]),
-                      default: _withCtx(() => [
-                        _createVNode(_component_q_card, { flat: "" }, {
-                          default: _withCtx(() => [
-                            _createVNode(_component_q_card_section, null, {
-                              default: _withCtx(() => [
-                                _cache[137] || (_cache[137] = _createElementVNode("div", { class: "text-caption text-grey-7 q-mb-sm" }, " Rankings let you charge more for popular names. Data comes from Cloudflare's public top-domains list and requires a read-only API token. ", -1 /* CACHED */)),
-                                _createVNode(_component_q_input, {
-                                  filled: "",
-                                  dense: "",
-                                  modelValue: _ctx.settingsFormDialog.data.cloudflare_access_token,
-                                  "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.cloudflare_access_token) = $event),
-                                  modelModifiers: { trim: true },
-                                  type: _ctx.showCloudflareToken ? 'text' : 'password',
-                                  label: "Cloudflare API token",
-                                  placeholder: "Read-only access token",
-                                  autocomplete: "off"
-                                }, {
-                                  append: _withCtx(() => [
-                                    _createVNode(_component_q_btn, {
-                                      flat: "",
-                                      dense: "",
-                                      round: "",
-                                      icon: _ctx.showCloudflareToken ? 'visibility_off' : 'visibility',
-                                      onClick: $event => (_ctx.showCloudflareToken = !_ctx.showCloudflareToken)
-                                    }, {
-                                      default: _withCtx(() => [
-                                        _createVNode(_component_q_tooltip, null, {
-                                          default: _withCtx(() => [
-                                            _createElementVNode("span", {
-                                              textContent: _toDisplayString(_ctx.showCloudflareToken ? 'Hide token' : 'Show token')
-                                            }, null, 8 /* PROPS */, _hoisted_79)
-                                          ]),
-                                          _: 1 /* STABLE */
-                                        })
-                                      ]),
-                                      _: 1 /* STABLE */
-                                    }, 8 /* PROPS */, ["icon", "onClick"])
-                                  ]),
-                                  _: 1 /* STABLE */
-                                }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "type"]),
-                                _createElementVNode("div", _hoisted_80, [
-                                  (_ctx.g.user.admin)
-                                    ? (_openBlock(), _createBlock(_component_q_btn_dropdown, {
-                                        key: 0,
-                                        onClick: $event => (_ctx.refreshDomainRanking(200)),
-                                        outline: "",
-                                        split: "",
-                                        color: "primary",
-                                        icon: "refresh",
-                                        label: "Refresh top 200",
-                                        disable: !_ctx.cloudflareConfigured
-                                      }, {
+                _createElementVNode("div", _hoisted_82, [
+                  _createVNode(_component_q_expansion_item, {
+                    "default-opened": "",
+                    icon: "trending_up",
+                    label: "Popularity ranking (Cloudflare)",
+                    "header-class": "text-weight-medium"
+                  }, {
+                    header: _withCtx(() => [
+                      _createVNode(_component_q_item_section, { avatar: "" }, {
+                        default: _withCtx(() => [
+                          _createVNode(_component_q_icon, { name: "trending_up" })
+                        ]),
+                        _: 1 /* STABLE */
+                      }),
+                      _createVNode(_component_q_item_section, null, {
+                        default: _withCtx(() => [
+                          _createVNode(_component_q_item_label, { class: "text-weight-medium" }, {
+                            default: _withCtx(() => [...(_cache[136] || (_cache[136] = [
+                              _createTextVNode(" Popularity ranking (Cloudflare) ", -1 /* CACHED */)
+                            ]))]),
+                            _: 1 /* STABLE */
+                          })
+                        ]),
+                        _: 1 /* STABLE */
+                      }),
+                      _createVNode(_component_q_item_section, { side: "" }, {
+                        default: _withCtx(() => [
+                          _createVNode(_component_q_chip, {
+                            dense: "",
+                            outline: !_ctx.cloudflareConfigured,
+                            color: _ctx.cloudflareConfigured ? 'positive' : undefined,
+                            "text-color": _ctx.cloudflareConfigured ? 'white' : undefined,
+                            icon: _ctx.cloudflareConfigured ? 'check' : 'remove'
+                          }, {
+                            default: _withCtx(() => [
+                              _createElementVNode("span", {
+                                textContent: _toDisplayString(_ctx.cloudflareConfigured ? 'Configured' : 'Not set')
+                              }, null, 8 /* PROPS */, _hoisted_83)
+                            ]),
+                            _: 1 /* STABLE */
+                          }, 8 /* PROPS */, ["outline", "color", "text-color", "icon"])
+                        ]),
+                        _: 1 /* STABLE */
+                      })
+                    ]),
+                    default: _withCtx(() => [
+                      _createVNode(_component_q_card, { flat: "" }, {
+                        default: _withCtx(() => [
+                          _createVNode(_component_q_card_section, null, {
+                            default: _withCtx(() => [
+                              _cache[137] || (_cache[137] = _createElementVNode("div", { class: "text-caption text-grey-7 q-mb-sm" }, " Rankings let you charge more for popular names. Data comes from Cloudflare's public top-domains list and requires a read-only API token. ", -1 /* CACHED */)),
+                              _createVNode(_component_q_input, {
+                                filled: "",
+                                dense: "",
+                                modelValue: _ctx.settingsFormDialog.data.cloudflare_access_token,
+                                "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.cloudflare_access_token) = $event),
+                                modelModifiers: { trim: true },
+                                type: _ctx.showCloudflareToken ? 'text' : 'password',
+                                label: "Cloudflare API token",
+                                placeholder: "Read-only access token",
+                                autocomplete: "off"
+                              }, {
+                                append: _withCtx(() => [
+                                  _createVNode(_component_q_btn, {
+                                    flat: "",
+                                    dense: "",
+                                    round: "",
+                                    icon: _ctx.showCloudflareToken ? 'visibility_off' : 'visibility',
+                                    onClick: $event => (_ctx.showCloudflareToken = !_ctx.showCloudflareToken)
+                                  }, {
+                                    default: _withCtx(() => [
+                                      _createVNode(_component_q_tooltip, null, {
                                         default: _withCtx(() => [
-                                          _createVNode(_component_q_list, null, {
-                                            default: _withCtx(() => [
-                                              (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(_ctx.domainRankingBraketOptions, (bracket) => {
-                                                return _withDirectives((_openBlock(), _createBlock(_component_q_item, {
-                                                  key: bracket,
-                                                  clickable: "",
-                                                  onClick: $event => (_ctx.refreshDomainRanking(bracket))
-                                                }, {
-                                                  default: _withCtx(() => [
-                                                    _createVNode(_component_q_item_section, null, {
-                                                      default: _withCtx(() => [
-                                                        _createVNode(_component_q_item_label, {
-                                                          textContent: _toDisplayString('Refresh top ' + bracket.toLocaleString())
-                                                        }, null, 8 /* PROPS */, ["textContent"])
-                                                      ]),
-                                                      _: 2 /* DYNAMIC */
-                                                    }, 1024 /* DYNAMIC_SLOTS */)
-                                                  ]),
-                                                  _: 2 /* DYNAMIC */
-                                                }, 1032 /* PROPS, DYNAMIC_SLOTS */, ["onClick"])), [
-                                                  [_directive_close_popup]
-                                                ])
-                                              }), 128 /* KEYED_FRAGMENT */))
-                                            ]),
-                                            _: 1 /* STABLE */
-                                          })
+                                          _createElementVNode("span", {
+                                            textContent: _toDisplayString(_ctx.showCloudflareToken ? 'Hide token' : 'Show token')
+                                          }, null, 8 /* PROPS */, _hoisted_84)
                                         ]),
                                         _: 1 /* STABLE */
-                                      }, 8 /* PROPS */, ["onClick", "disable"]))
-                                    : _createCommentVNode("v-if", true),
-                                  (!_ctx.cloudflareConfigured)
-                                    ? (_openBlock(), _createElementBlock("div", _hoisted_81, " Add a token above to enable refreshing. "))
-                                    : _createCommentVNode("v-if", true)
-                                ])
-                              ]),
-                              _: 1 /* STABLE */
-                            })
-                          ]),
-                          _: 1 /* STABLE */
-                        })
-                      ]),
-                      _: 1 /* STABLE */
-                    }),
-                    _createVNode(_component_q_expansion_item, {
-                      icon: "alternate_email",
-                      label: "Lightning Address",
-                      "header-class": "text-weight-medium"
-                    }, {
-                      header: _withCtx(() => [
-                        _createVNode(_component_q_item_section, { avatar: "" }, {
-                          default: _withCtx(() => [
-                            _createVNode(_component_q_icon, { name: "alternate_email" })
-                          ]),
-                          _: 1 /* STABLE */
-                        }),
-                        _createVNode(_component_q_item_section, null, {
-                          default: _withCtx(() => [
-                            _createVNode(_component_q_item_label, { class: "text-weight-medium" }, {
-                              default: _withCtx(() => [...(_cache[138] || (_cache[138] = [
-                                _createTextVNode(" Lightning Address ", -1 /* CACHED */)
-                              ]))]),
-                              _: 1 /* STABLE */
-                            })
-                          ]),
-                          _: 1 /* STABLE */
-                        }),
-                        _createVNode(_component_q_item_section, { side: "" }, {
-                          default: _withCtx(() => [
-                            _createVNode(_component_q_chip, {
-                              dense: "",
-                              outline: !_ctx.lnaddressConfigured,
-                              color: _ctx.lnaddressConfigured ? 'positive' : undefined,
-                              "text-color": _ctx.lnaddressConfigured ? 'white' : undefined,
-                              icon: _ctx.lnaddressConfigured ? 'check' : 'remove'
-                            }, {
-                              default: _withCtx(() => [
-                                _createElementVNode("span", {
-                                  textContent: _toDisplayString(_ctx.lnaddressConfigured ? 'Configured' : 'Not set')
-                                }, null, 8 /* PROPS */, _hoisted_82)
-                              ]),
-                              _: 1 /* STABLE */
-                            }, 8 /* PROPS */, ["outline", "color", "text-color", "icon"])
-                          ]),
-                          _: 1 /* STABLE */
-                        })
-                      ]),
-                      default: _withCtx(() => [
-                        _createVNode(_component_q_card, { flat: "" }, {
-                          default: _withCtx(() => [
-                            _createVNode(_component_q_card_section, null, {
-                              default: _withCtx(() => [
-                                _cache[139] || (_cache[139] = _createElementVNode("div", { class: "text-caption text-grey-7 q-mb-sm" }, " Optional: let buyers use their handle as a Lightning Address. Requires an HTTPS endpoint and an admin-level API key. ", -1 /* CACHED */)),
-                                _createVNode(_component_q_input, {
-                                  filled: "",
-                                  dense: "",
-                                  class: "q-mb-md",
-                                  modelValue: _ctx.settingsFormDialog.data.approved_domain,
-                                  "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.approved_domain) = $event),
-                                  modelModifiers: { trim: true },
-                                  label: "Approved domain ID",
-                                  hint: "Only identities on this domain can provision addresses."
-                                }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
-                                (_ctx.settingsFormDialog.data.lnaddress_configured)
-                                  ? (_openBlock(), _createBlock(_component_q_checkbox, {
+                                      })
+                                    ]),
+                                    _: 1 /* STABLE */
+                                  }, 8 /* PROPS */, ["icon", "onClick"])
+                                ]),
+                                _: 1 /* STABLE */
+                              }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "type"]),
+                              _createElementVNode("div", _hoisted_85, [
+                                (_ctx.g.user.admin)
+                                  ? (_openBlock(), _createBlock(_component_q_btn_dropdown, {
                                       key: 0,
-                                      modelValue: _ctx.settingsFormDialog.data.clear_lnaddress_api_admin_key,
-                                      "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.clear_lnaddress_api_admin_key) = $event),
-                                      label: "Remove Lightning address key"
-                                    }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]))
-                                  : _createCommentVNode("v-if", true),
-                                (_ctx.settingsFormDialog.data.cloudflare_configured)
-                                  ? (_openBlock(), _createBlock(_component_q_checkbox, {
-                                      key: 1,
-                                      modelValue: _ctx.settingsFormDialog.data.clear_cloudflare_access_token,
-                                      "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.clear_cloudflare_access_token) = $event),
-                                      label: "Remove Cloudflare token"
-                                    }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]))
-                                  : _createCommentVNode("v-if", true),
-                                _createVNode(_component_q_input, {
-                                  filled: "",
-                                  dense: "",
-                                  class: "q-mb-md",
-                                  modelValue: _ctx.settingsFormDialog.data.lnaddress_api_endpoint,
-                                  "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.lnaddress_api_endpoint) = $event),
-                                  modelModifiers: { trim: true },
-                                  label: "Lightning Address API endpoint",
-                                  placeholder: "https://nostr.com"
-                                }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
-                                _createVNode(_component_q_input, {
-                                  filled: "",
-                                  dense: "",
-                                  modelValue: _ctx.settingsFormDialog.data.lnaddress_api_admin_key,
-                                  "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.lnaddress_api_admin_key) = $event),
-                                  modelModifiers: { trim: true },
-                                  type: _ctx.showLnaddressAdminKey ? 'text' : 'password',
-                                  label: "Lightning Address admin key",
-                                  hint: "Must belong to an admin user.",
-                                  autocomplete: "off"
-                                }, {
-                                  append: _withCtx(() => [
-                                    _createVNode(_component_q_btn, {
-                                      flat: "",
-                                      dense: "",
-                                      round: "",
-                                      icon: _ctx.showLnaddressAdminKey ? 'visibility_off' : 'visibility',
-                                      onClick: $event => (_ctx.showLnaddressAdminKey = !_ctx.showLnaddressAdminKey)
+                                      onClick: $event => (_ctx.refreshDomainRanking(200)),
+                                      outline: "",
+                                      split: "",
+                                      color: "primary",
+                                      icon: "refresh",
+                                      label: "Refresh top 200",
+                                      disable: !_ctx.cloudflareConfigured
                                     }, {
                                       default: _withCtx(() => [
-                                        _createVNode(_component_q_tooltip, null, {
+                                        _createVNode(_component_q_list, null, {
                                           default: _withCtx(() => [
-                                            _createElementVNode("span", {
-                                              textContent: _toDisplayString(_ctx.showLnaddressAdminKey ? 'Hide key' : 'Show key')
-                                            }, null, 8 /* PROPS */, _hoisted_83)
+                                            (_openBlock(true), _createElementBlock(_Fragment, null, _renderList(_ctx.domainRankingBraketOptions, (bracket) => {
+                                              return _withDirectives((_openBlock(), _createBlock(_component_q_item, {
+                                                key: bracket,
+                                                clickable: "",
+                                                onClick: $event => (_ctx.refreshDomainRanking(bracket))
+                                              }, {
+                                                default: _withCtx(() => [
+                                                  _createVNode(_component_q_item_section, null, {
+                                                    default: _withCtx(() => [
+                                                      _createVNode(_component_q_item_label, {
+                                                        textContent: _toDisplayString('Refresh top ' + bracket.toLocaleString())
+                                                      }, null, 8 /* PROPS */, ["textContent"])
+                                                    ]),
+                                                    _: 2 /* DYNAMIC */
+                                                  }, 1024 /* DYNAMIC_SLOTS */)
+                                                ]),
+                                                _: 2 /* DYNAMIC */
+                                              }, 1032 /* PROPS, DYNAMIC_SLOTS */, ["onClick"])), [
+                                                [_directive_close_popup]
+                                              ])
+                                            }), 128 /* KEYED_FRAGMENT */))
                                           ]),
                                           _: 1 /* STABLE */
                                         })
                                       ]),
                                       _: 1 /* STABLE */
-                                    }, 8 /* PROPS */, ["icon", "onClick"])
-                                  ]),
-                                  _: 1 /* STABLE */
-                                }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "type"])
-                              ]),
-                              _: 1 /* STABLE */
-                            })
-                          ]),
-                          _: 1 /* STABLE */
-                        })
-                      ]),
-                      _: 1 /* STABLE */
-                    }),
-                    _createElementVNode("div", _hoisted_84, [
-                      _createVNode(_component_q_btn, {
-                        unelevated: "",
-                        color: "primary",
-                        type: "submit",
-                        label: "Save settings"
-                      }),
-                      _withDirectives((_openBlock(), _createBlock(_component_q_btn, {
-                        flat: "",
-                        color: "grey-7",
-                        class: "q-ml-auto"
-                      }, {
-                        default: _withCtx(() => [...(_cache[140] || (_cache[140] = [
-                          _createTextVNode("Cancel", -1 /* CACHED */)
-                        ]))]),
+                                    }, 8 /* PROPS */, ["onClick", "disable"]))
+                                  : _createCommentVNode("v-if", true),
+                                (!_ctx.cloudflareConfigured)
+                                  ? (_openBlock(), _createElementBlock("div", _hoisted_86, " Add a token above to enable refreshing. "))
+                                  : _createCommentVNode("v-if", true)
+                              ])
+                            ]),
+                            _: 1 /* STABLE */
+                          })
+                        ]),
                         _: 1 /* STABLE */
-                      })), [
-                        [_directive_close_popup]
-                      ])
+                      })
+                    ]),
+                    _: 1 /* STABLE */
+                  }),
+                  _createVNode(_component_q_expansion_item, {
+                    icon: "alternate_email",
+                    label: "Lightning Address",
+                    "header-class": "text-weight-medium"
+                  }, {
+                    header: _withCtx(() => [
+                      _createVNode(_component_q_item_section, { avatar: "" }, {
+                        default: _withCtx(() => [
+                          _createVNode(_component_q_icon, { name: "alternate_email" })
+                        ]),
+                        _: 1 /* STABLE */
+                      }),
+                      _createVNode(_component_q_item_section, null, {
+                        default: _withCtx(() => [
+                          _createVNode(_component_q_item_label, { class: "text-weight-medium" }, {
+                            default: _withCtx(() => [...(_cache[138] || (_cache[138] = [
+                              _createTextVNode(" Lightning Address ", -1 /* CACHED */)
+                            ]))]),
+                            _: 1 /* STABLE */
+                          })
+                        ]),
+                        _: 1 /* STABLE */
+                      }),
+                      _createVNode(_component_q_item_section, { side: "" }, {
+                        default: _withCtx(() => [
+                          _createVNode(_component_q_chip, {
+                            dense: "",
+                            outline: !_ctx.lnaddressConfigured,
+                            color: _ctx.lnaddressConfigured ? 'positive' : undefined,
+                            "text-color": _ctx.lnaddressConfigured ? 'white' : undefined,
+                            icon: _ctx.lnaddressConfigured ? 'check' : 'remove'
+                          }, {
+                            default: _withCtx(() => [
+                              _createElementVNode("span", {
+                                textContent: _toDisplayString(_ctx.lnaddressConfigured ? 'Configured' : 'Not set')
+                              }, null, 8 /* PROPS */, _hoisted_87)
+                            ]),
+                            _: 1 /* STABLE */
+                          }, 8 /* PROPS */, ["outline", "color", "text-color", "icon"])
+                        ]),
+                        _: 1 /* STABLE */
+                      })
+                    ]),
+                    default: _withCtx(() => [
+                      _createVNode(_component_q_card, { flat: "" }, {
+                        default: _withCtx(() => [
+                          _createVNode(_component_q_card_section, null, {
+                            default: _withCtx(() => [
+                              _cache[139] || (_cache[139] = _createElementVNode("div", { class: "text-caption text-grey-7 q-mb-sm" }, " Optional: let buyers use their handle as a Lightning Address. Requires an HTTPS endpoint and an admin-level API key. ", -1 /* CACHED */)),
+                              _createVNode(_component_q_input, {
+                                filled: "",
+                                dense: "",
+                                class: "q-mb-md",
+                                modelValue: _ctx.settingsFormDialog.data.approved_domain,
+                                "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.approved_domain) = $event),
+                                modelModifiers: { trim: true },
+                                label: "Approved domain ID",
+                                hint: "Only identities on this domain can provision addresses."
+                              }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
+                              (_ctx.settingsFormDialog.data.lnaddress_configured)
+                                ? (_openBlock(), _createBlock(_component_q_checkbox, {
+                                    key: 0,
+                                    modelValue: _ctx.settingsFormDialog.data.clear_lnaddress_api_admin_key,
+                                    "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.clear_lnaddress_api_admin_key) = $event),
+                                    label: "Remove Lightning address key"
+                                  }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]))
+                                : _createCommentVNode("v-if", true),
+                              (_ctx.settingsFormDialog.data.cloudflare_configured)
+                                ? (_openBlock(), _createBlock(_component_q_checkbox, {
+                                    key: 1,
+                                    modelValue: _ctx.settingsFormDialog.data.clear_cloudflare_access_token,
+                                    "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.clear_cloudflare_access_token) = $event),
+                                    label: "Remove Cloudflare token"
+                                  }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]))
+                                : _createCommentVNode("v-if", true),
+                              _createVNode(_component_q_input, {
+                                filled: "",
+                                dense: "",
+                                class: "q-mb-md",
+                                modelValue: _ctx.settingsFormDialog.data.lnaddress_api_endpoint,
+                                "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.lnaddress_api_endpoint) = $event),
+                                modelModifiers: { trim: true },
+                                label: "Lightning Address API endpoint",
+                                placeholder: "https://nostr.com"
+                              }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue"]),
+                              _createVNode(_component_q_input, {
+                                filled: "",
+                                dense: "",
+                                modelValue: _ctx.settingsFormDialog.data.lnaddress_api_admin_key,
+                                "onUpdate:modelValue": $event => ((_ctx.settingsFormDialog.data.lnaddress_api_admin_key) = $event),
+                                modelModifiers: { trim: true },
+                                type: _ctx.showLnaddressAdminKey ? 'text' : 'password',
+                                label: "Lightning Address admin key",
+                                hint: "Must belong to an admin user.",
+                                autocomplete: "off"
+                              }, {
+                                append: _withCtx(() => [
+                                  _createVNode(_component_q_btn, {
+                                    flat: "",
+                                    dense: "",
+                                    round: "",
+                                    icon: _ctx.showLnaddressAdminKey ? 'visibility_off' : 'visibility',
+                                    onClick: $event => (_ctx.showLnaddressAdminKey = !_ctx.showLnaddressAdminKey)
+                                  }, {
+                                    default: _withCtx(() => [
+                                      _createVNode(_component_q_tooltip, null, {
+                                        default: _withCtx(() => [
+                                          _createElementVNode("span", {
+                                            textContent: _toDisplayString(_ctx.showLnaddressAdminKey ? 'Hide key' : 'Show key')
+                                          }, null, 8 /* PROPS */, _hoisted_88)
+                                        ]),
+                                        _: 1 /* STABLE */
+                                      })
+                                    ]),
+                                    _: 1 /* STABLE */
+                                  }, 8 /* PROPS */, ["icon", "onClick"])
+                                ]),
+                                _: 1 /* STABLE */
+                              }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "type"])
+                            ]),
+                            _: 1 /* STABLE */
+                          })
+                        ]),
+                        _: 1 /* STABLE */
+                      })
+                    ]),
+                    _: 1 /* STABLE */
+                  }),
+                  _createElementVNode("div", _hoisted_89, [
+                    _createVNode(_component_q_btn, {
+                      unelevated: "",
+                      color: "primary",
+                      onClick: _ctx.updateSettings,
+                      label: "Save settings"
+                    }, null, 8 /* PROPS */, ["onClick"]),
+                    _withDirectives((_openBlock(), _createBlock(_component_q_btn, {
+                      flat: "",
+                      color: "grey-7",
+                      class: "q-ml-auto"
+                    }, {
+                      default: _withCtx(() => [...(_cache[140] || (_cache[140] = [
+                        _createTextVNode("Cancel", -1 /* CACHED */)
+                      ]))]),
+                      _: 1 /* STABLE */
+                    })), [
+                      [_directive_close_popup]
                     ])
-                  ]),
-                  _: 1 /* STABLE */
-                }, 8 /* PROPS */, ["onSubmit"])
+                  ])
+                ])
               ]),
               _: 1 /* STABLE */
             }))
@@ -2743,17 +2726,17 @@ return function render(_ctx, _cache) {
               onKeydown: _withKeys(_ctx.runLookup, ["enter"])
             }, {
               append: _withCtx(() => [
-                _createElementVNode("span", _hoisted_85, [
+                _createElementVNode("span", _hoisted_90, [
                   _cache[142] || (_cache[142] = _createTextVNode("@", -1 /* CACHED */)),
                   _createElementVNode("span", {
                     textContent: _toDisplayString(_ctx.lookupDialog.domain)
-                  }, null, 8 /* PROPS */, _hoisted_86)
+                  }, null, 8 /* PROPS */, _hoisted_91)
                 ])
               ]),
               _: 1 /* STABLE */
             }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "onKeydown"]),
             (_ctx.lookupDialog.name)
-              ? (_openBlock(), _createElementBlock("div", _hoisted_87, [
+              ? (_openBlock(), _createElementBlock("div", _hoisted_92, [
                   _cache[144] || (_cache[144] = _createElementVNode("div", { class: "text-caption text-grey-7" }, "Request URL", -1 /* CACHED */)),
                   _createVNode(_component_q_input, {
                     filled: "",
@@ -2785,7 +2768,7 @@ return function render(_ctx, _cache) {
                   }, 8 /* PROPS */, ["model-value"])
                 ]))
               : _createCommentVNode("v-if", true),
-            _createElementVNode("div", _hoisted_88, [
+            _createElementVNode("div", _hoisted_93, [
               _createVNode(_component_q_btn, {
                 unelevated: "",
                 color: "primary",
@@ -2814,8 +2797,8 @@ return function render(_ctx, _cache) {
               ])
             ]),
             (_ctx.lookupDialog.result)
-              ? (_openBlock(), _createElementBlock("div", _hoisted_89, [
-                  _createElementVNode("div", _hoisted_90, [
+              ? (_openBlock(), _createElementBlock("div", _hoisted_94, [
+                  _createElementVNode("div", _hoisted_95, [
                     _cache[145] || (_cache[145] = _createElementVNode("div", { class: "text-caption text-grey-7" }, "Response", -1 /* CACHED */)),
                     _createVNode(_component_q_space),
                     _createVNode(_component_q_chip, {
@@ -2826,18 +2809,17 @@ return function render(_ctx, _cache) {
                       default: _withCtx(() => [
                         _createElementVNode("span", {
                           textContent: _toDisplayString(_ctx.lookupDialog.match ? 'Handle resolved' : 'No mapping found')
-                        }, null, 8 /* PROPS */, _hoisted_91)
+                        }, null, 8 /* PROPS */, _hoisted_96)
                       ]),
                       _: 1 /* STABLE */
                     }, 8 /* PROPS */, ["color"])
                   ]),
                   _createElementVNode("pre", {
-                    class: "nip5-code-block q-pa-md rounded-borders q-mt-xs",
-                    style: {"overflow-x":"auto","font-size":"12px"},
+                    class: "nip5-json nip5-code-block q-pa-md rounded-borders q-mt-xs",
                     textContent: _toDisplayString(_ctx.lookupDialog.result)
-                  }, null, 8 /* PROPS */, _hoisted_92),
+                  }, null, 8 /* PROPS */, _hoisted_97),
                   (!_ctx.lookupDialog.match)
-                    ? (_openBlock(), _createElementBlock("div", _hoisted_93, [...(_cache[146] || (_cache[146] = [
+                    ? (_openBlock(), _createElementBlock("div", _hoisted_98, [...(_cache[146] || (_cache[146] = [
                         _createTextVNode(" An empty ", -1 /* CACHED */),
                         _createElementVNode("span", { class: "text-monospace" }, "names", -1 /* CACHED */),
                         _createTextVNode(" object usually means the handle has not been sold yet, or the address is not active. ", -1 /* CACHED */)
@@ -2879,7 +2861,7 @@ return function render(_ctx, _cache) {
                 ]),
                 _: 1 /* STABLE */
               })
-            ], 8 /* PROPS */, _hoisted_94),
+            ], 8 /* PROPS */, _hoisted_99),
             _cache[150] || (_cache[150] = _createElementVNode("br", null, null, -1 /* CACHED */)),
             _createVNode(_component_q_btn, {
               outline: "",
@@ -3128,6 +3110,18 @@ return function render(_ctx, _cache) {
               "header-class": "text-grey-7"
             }, {
               default: _withCtx(() => [
+                (_ctx.providers.length && _ctx.domainForm.data.currency!=='sats')
+                  ? (_openBlock(), _createBlock(_component_q_select, {
+                      key: 0,
+                      filled: "",
+                      dense: "",
+                      clearable: "",
+                      modelValue: _ctx.domainForm.data.fiat_provider,
+                      "onUpdate:modelValue": $event => ((_ctx.domainForm.data.fiat_provider) = $event),
+                      options: _ctx.providers,
+                      label: "Optional fiat checkout provider"
+                    }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "options"]))
+                  : _createCommentVNode("v-if", true),
                 _createVNode(_component_q_input, {
                   filled: "",
                   dense: "",
@@ -3164,7 +3158,7 @@ return function render(_ctx, _cache) {
                 }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "disable"]),
                 (_ctx.domainForm.data.cost_extra.transfers_enabled)
                   ? (_openBlock(), _createBlock(_component_q_checkbox, {
-                      key: 0,
+                      key: 1,
                       modelValue: _ctx.domainForm.data.cost_extra.disable_transfers,
                       "onUpdate:modelValue": $event => ((_ctx.domainForm.data.cost_extra.disable_transfers) = $event),
                       label: "Disable transfers"
@@ -3911,10 +3905,7 @@ const _hoisted_11 = { class: "text-caption text-grey-7 col-auto" }
 const _hoisted_12 = ["textContent"]
 const _hoisted_13 = { class: "text-grey-8 text-body1" }
 const _hoisted_14 = ["textContent"]
-const _hoisted_15 = {
-  class: "q-mt-sm",
-  style: {"min-height":"24px"}
-}
+const _hoisted_15 = { class: "nip5-key-label q-mt-sm" }
 const _hoisted_16 = {
   key: 0,
   class: "text-caption text-grey-7"
@@ -3966,10 +3957,7 @@ const _hoisted_48 = { class: "col-12 col-sm-auto" }
 const _hoisted_49 = ["textContent"]
 const _hoisted_50 = { class: "row items-center no-wrap q-gutter-x-md nip5-section-head" }
 const _hoisted_51 = { class: "text-caption text-grey-7 q-mb-md" }
-const _hoisted_52 = {
-  class: "q-mt-sm",
-  style: {"min-height":"20px"}
-}
+const _hoisted_52 = { class: "nip5-summary q-mt-sm" }
 const _hoisted_53 = ["textContent"]
 const _hoisted_54 = { class: "q-mt-lg" }
 const _hoisted_55 = { class: "text-subtitle2 q-mb-sm" }
@@ -4002,7 +3990,6 @@ const _hoisted_77 = ["textContent"]
 return function render(_ctx, _cache) {
   const _component_q_icon = _resolveComponent("q-icon")
   const _component_q_input = _resolveComponent("q-input")
-  const _component_q_spinner_dots = _resolveComponent("q-spinner-dots")
   const _component_q_tooltip = _resolveComponent("q-tooltip")
   const _component_q_btn = _resolveComponent("q-btn")
   const _component_q_card = _resolveComponent("q-card")
@@ -4015,6 +4002,7 @@ return function render(_ctx, _cache) {
   const _component_q_chip = _resolveComponent("q-chip")
   const _component_q_btn_toggle = _resolveComponent("q-btn-toggle")
   const _component_q_expansion_item = _resolveComponent("q-expansion-item")
+  const _component_q_toggle = _resolveComponent("q-toggle")
   const _component_qrcode_vue = _resolveComponent("qrcode-vue")
   const _component_q_responsive = _resolveComponent("q-responsive")
   const _component_q_card_section = _resolveComponent("q-card-section")
@@ -4079,6 +4067,7 @@ return function render(_ctx, _cache) {
                     modelValue: _ctx.form.local_part,
                     "onUpdate:modelValue": $event => ((_ctx.form.local_part) = $event),
                     modelModifiers: { trim: true },
+                    disable: !!_ctx.invoice || _ctx.creatingInvoice,
                     label: "Your name",
                     placeholder: "yourname",
                     error: _ctx.availability.state === 'taken' || _ctx.availability.state === 'invalid',
@@ -4095,13 +4084,14 @@ return function render(_ctx, _cache) {
                       ])
                     ]),
                     _: 1 /* STABLE */
-                  }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "error", "error-message", "onKeydown"]),
+                  }, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "disable", "error", "error-message", "onKeydown"]),
                   _createElementVNode("div", _hoisted_15, [
                     (_ctx.availability.state === 'checking')
                       ? (_openBlock(), _createElementBlock("div", _hoisted_16, [
-                          _createVNode(_component_q_spinner_dots, {
-                            size: "sm",
-                            class: "q-mr-xs"
+                          _createVNode(_component_q_icon, {
+                            name: "sync",
+                            class: "q-mr-xs rotating",
+                            size: "sm"
                           }),
                           _cache[7] || (_cache[7] = _createTextVNode(" Checking availability… ", -1 /* CACHED */))
                         ]))
@@ -4739,6 +4729,14 @@ return function render(_ctx, _cache) {
                 _: 1 /* STABLE */
               }),
               _createCommentVNode(" Actions: secondary back-to-name on the left, primary pay on\n           the right. Stack on xs so the primary CTA is always full width\n           where thumbs land. "),
+              (_ctx.provider && _ctx.availability.price>0)
+                ? (_openBlock(), _createBlock(_component_q_toggle, {
+                    key: 0,
+                    modelValue: _ctx.fiat,
+                    "onUpdate:modelValue": $event => ((_ctx.fiat) = $event),
+                    label: 'Pay with '+_ctx.provider
+                  }, null, 8 /* PROPS */, ["modelValue", "onUpdate:modelValue", "label"]))
+                : _createCommentVNode("v-if", true),
               _createElementVNode("div", _hoisted_65, [
                 _createElementVNode("div", _hoisted_66, [
                   _createVNode(_component_q_btn, {
@@ -4756,12 +4754,20 @@ return function render(_ctx, _cache) {
                     unelevated: "",
                     color: "primary",
                     "icon-right": "flash_on",
-                    label: "Generate Lightning invoice",
+                    label: _ctx.availability.price===0?'Claim identity':_ctx.fiat?'Proceed to checkout':'Generate Lightning invoice',
                     class: "full-width",
                     loading: _ctx.creatingInvoice,
                     disable: _ctx.pubkeyState !== 'npub' && _ctx.pubkeyState !== 'hex',
                     onClick: _ctx.createAddress
-                  }, null, 8 /* PROPS */, ["loading", "disable", "onClick"])
+                  }, {
+                    loading: _withCtx(() => [
+                      _createVNode(_component_q_icon, {
+                        name: "sync",
+                        class: "rotating"
+                      })
+                    ]),
+                    _: 1 /* STABLE */
+                  }, 8 /* PROPS */, ["label", "loading", "disable", "onClick"])
                 ])
               ])
             ]),
@@ -4795,8 +4801,7 @@ return function render(_ctx, _cache) {
               _cache[51] || (_cache[51] = _createElementVNode("div", { class: "text-caption text-grey-7 q-mb-md text-left" }, " Use any Lightning wallet. Your handle activates the moment payment lands. ", -1 /* CACHED */)),
               _createVNode(_component_q_responsive, {
                 ratio: 1,
-                class: "q-mx-auto cursor-pointer",
-                style: {"max-width":"280px"},
+                class: "nip5-invoice q-mx-auto cursor-pointer",
                 onClick: _ctx.openInWallet
               }, {
                 default: _withCtx(() => [
@@ -4825,16 +4830,17 @@ return function render(_ctx, _cache) {
                     outline: "",
                     color: "primary",
                     icon: "open_in_new",
-                    label: "Copy to wallet",
+                    label: _ctx.fiat?'Open checkout':'Copy to wallet',
                     class: "full-width",
                     onClick: _ctx.openInWallet
-                  }, null, 8 /* PROPS */, ["onClick"])
+                  }, null, 8 /* PROPS */, ["label", "onClick"])
                 ])
               ]),
               _createElementVNode("div", _hoisted_74, [
-                _createVNode(_component_q_spinner_dots, {
-                  size: "sm",
-                  class: "q-mr-xs"
+                _createVNode(_component_q_icon, {
+                  name: "sync",
+                  class: "q-mr-xs rotating",
+                  size: "sm"
                 }),
                 _cache[50] || (_cache[50] = _createTextVNode(" Waiting for payment… ", -1 /* CACHED */))
               ])
@@ -4958,10 +4964,7 @@ const _hoisted_2 = { class: "col-12 col-md-8 col-lg-6" }
 const _hoisted_3 = { class: "row items-center no-wrap q-gutter-md" }
 const _hoisted_4 = { class: "row items-center no-wrap" }
 const _hoisted_5 = ["textContent"]
-const _hoisted_6 = {
-  class: "q-mt-sm",
-  style: {"min-height":"20px"}
-}
+const _hoisted_6 = { class: "nip5-summary q-mt-sm" }
 const _hoisted_7 = ["textContent"]
 const _hoisted_8 = { class: "q-mt-md" }
 const _hoisted_9 = { class: "text-subtitle2 q-mb-sm" }
@@ -5218,10 +5221,7 @@ return function render(_ctx, _cache) {
                     default: _withCtx(() => [
                       _cache[11] || (_cache[11] = _createElementVNode("div", { class: "text-subtitle2 q-mb-sm" }, "Review change", -1 /* CACHED */)),
                       _createElementVNode("div", _hoisted_10, [
-                        _cache[9] || (_cache[9] = _createElementVNode("div", {
-                          class: "col-auto text-caption text-grey-7",
-                          style: {"width":"48px"}
-                        }, " From ", -1 /* CACHED */)),
+                        _cache[9] || (_cache[9] = _createElementVNode("div", { class: "nip5-hint col-auto text-caption text-grey-7" }, "From", -1 /* CACHED */)),
                         _createElementVNode("div", _hoisted_11, [
                           _createElementVNode("span", {
                             textContent: _toDisplayString(_ctx.truncate(_ctx.currentPubkey, 14, 6))
@@ -5229,10 +5229,7 @@ return function render(_ctx, _cache) {
                         ])
                       ]),
                       _createElementVNode("div", _hoisted_13, [
-                        _cache[10] || (_cache[10] = _createElementVNode("div", {
-                          class: "col-auto text-caption text-grey-7",
-                          style: {"width":"48px"}
-                        }, " To ", -1 /* CACHED */)),
+                        _cache[10] || (_cache[10] = _createElementVNode("div", { class: "nip5-hint col-auto text-caption text-grey-7" }, "To", -1 /* CACHED */)),
                         _createElementVNode("div", _hoisted_14, [
                           _createElementVNode("span", {
                             textContent: _toDisplayString(_ctx.truncate(_ctx.form.pubkey, 14, 6))
@@ -5276,7 +5273,15 @@ return function render(_ctx, _cache) {
                   loading: _ctx.submitting,
                   disable: !_ctx.canSubmit,
                   onClick: _ctx.rotateKey
-                }, null, 8 /* PROPS */, ["loading", "disable", "onClick"])
+                }, {
+                  loading: _withCtx(() => [
+                    _createVNode(_component_q_icon, {
+                      name: "sync",
+                      class: "rotating"
+                    })
+                  ]),
+                  _: 1 /* STABLE */
+                }, 8 /* PROPS */, ["loading", "disable", "onClick"])
               ])
             ]),
             _: 1 /* STABLE */
@@ -5375,11 +5380,15 @@ async function send(method, path, body) {
       const rows = [
         ...new Set(
           body
-            .split(/\r?\n/)
+            .split(/\r\n|[\r\n]/)
             .map(s => s.trim().toLowerCase())
             .filter(Boolean)
         )
       ]
+      if (
+        rows.some(s => !/^[a-z0-9._]{1,128}$/.test(s) || s === '.' || s === '_')
+      )
+        throw new Error('Invalid identifier. Check the list before importing.')
       for (let i = 0; i < rows.length; i += 30)
         await call(path, method, {
           identifiers: rows.slice(i, i + 30).join('\n')
@@ -5416,6 +5425,7 @@ const baseMixin = {
   data() {
     return {
       base_url: origin + '/',
+      providers: walletInfo.providers,
       g: {
         user: {
           admin: document.querySelector('#nostrnames').dataset.page === 'admin',
@@ -6271,11 +6281,13 @@ function makeDomain(baseMixin, info, context) {
       },
       saveDomain: async function () {
         try {
-          const result = await LNbits.api.request(
-            'PUT',
-            '/domain',
-            this.domainForm.data
-          )
+          const result = await LNbits.api.request('PUT', '/domain', {
+            ...this.domainForm.data,
+            fiat_provider:
+              this.domainForm.data.currency === 'sats'
+                ? ''
+                : this.domainForm.data.fiat_provider
+          })
           this.domainForm.data = result.data
           this.$q.notify({type: 'positive', message: 'Domain updated'})
         } catch (error) {
@@ -6397,10 +6409,15 @@ function makeSignup(baseMixin, info, context) {
         currency,
         baseCost,
         maxYears,
+        fiat: false,
+        provider: info.fiat_provider,
         form: {
           local_part: initialIdentifier || '',
           pubkey: '',
-          years: 1,
+          years: Math.min(
+            maxYears,
+            Math.max(1, parseInt(context.query.years) || 1)
+          ),
           promo_code: '',
           referer: ''
         },
@@ -6567,12 +6584,17 @@ function makeSignup(baseMixin, info, context) {
         if (el) el.scrollIntoView({behavior: 'smooth', block: 'center'})
       },
       openInWallet() {
-        // Hand the invoice to the OS protocol handler. Done via a click
-        // handler rather than an <a href="lightning:..."> so wallet browser
-        // extensions (Alby etc.) don't decorate our markup with their own
-        // floating icons.
+        // The parent only accepts HTTP(S) links. Copy the URI for a wallet.
         if (!this.invoice || !this.invoice.payment_request) return
-        this.copyText(this.invoice.payment_request, 'Invoice copied')
+        if (this.fiat)
+          return request({
+            action: 'navigation.open_new_tab',
+            url: this.invoice.payment_request
+          }).catch(error)
+        this.copyText(
+          'lightning:' + this.invoice.payment_request,
+          'Wallet URI copied'
+        )
       },
       async pasteFromClipboard() {
         try {
@@ -6599,6 +6621,7 @@ function makeSignup(baseMixin, info, context) {
           years: this.form.years,
           create_invoice: true
         }
+        if (this.fiat) payload.fiat_provider = this.provider
         if (signupProfile) Object.assign(payload, signupProfile)
         if (this.form.promo_code) payload.promo_code = this.form.promo_code
         if (this.form.referer) payload.referer = this.form.referer
@@ -6784,8 +6807,10 @@ async function start() {
     }
   } else {
     walletInfo = await call('/wallets')
-    if (domain_id) view = makeDomain(baseMixin, await call(api), context)
-    else {
+    if (domain_id) {
+      root.classList.add('domain')
+      view = makeDomain(baseMixin, await call(api), context)
+    } else {
       root.classList.add('dashboard')
       view = makeIndex(baseMixin, null, context)
     }

@@ -106,11 +106,13 @@ function makeDomain(baseMixin, info, context) {
       },
       saveDomain: async function () {
         try {
-          const result = await LNbits.api.request(
-            'PUT',
-            '/domain',
-            this.domainForm.data
-          )
+          const result = await LNbits.api.request('PUT', '/domain', {
+            ...this.domainForm.data,
+            fiat_provider:
+              this.domainForm.data.currency === 'sats'
+                ? ''
+                : this.domainForm.data.fiat_provider
+          })
           this.domainForm.data = result.data
           this.$q.notify({type: 'positive', message: 'Domain updated'})
         } catch (error) {
