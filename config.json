@@ -2,7 +2,7 @@
   "id": "nostrnames",
   "name": "Nostr Names",
   "short_description": "Sell and manage NIP-05 identities with Lightning, promotions and shared relay lists.",
-  "tile": "/ext-assets/nostrnames/image/nostrnip5.png",
+  "tile": "/ext-assets/nostrnames/assets/icon.png",
   "version": "0.1.0",
   "min_lnbits_version": "1.7.1",
   "extension_type": "wasm",
@@ -249,7 +249,7 @@
     {
       "path": "/nostrnames/admin",
       "auth": "admin",
-      "entrypoint": "ui/index.html",
+      "entrypoint": "ui/admin.html",
       "path_params": {}
     },
     {
@@ -271,7 +271,7 @@
     {
       "path": "/nostrnames/account/{domain_id}",
       "auth": "user",
-      "entrypoint": "ui/index.html",
+      "entrypoint": "ui/account.html",
       "path_params": {
         "domain_id": "domain_id"
       }

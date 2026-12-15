@@ -1,0 +1,695 @@
+<div class="row q-col-gutter-md q-pa-md">
+  <!-- Main column -->
+  <div class="col-12 col-lg-8">
+    <!-- Breadcrumb -->
+    <q-breadcrumbs class="text-grey-7 q-mb-sm" separator="›">
+      <q-breadcrumbs-el
+        icon="dashboard"
+        label="Dashboard"
+        @click="open('/ext/nostrnames')"
+      ></q-breadcrumbs-el>
+      <q-breadcrumbs-el :label="domainForm.data.domain"></q-breadcrumbs-el>
+    </q-breadcrumbs>
+
+    <!-- Page header -->
+    <q-card class="q-pa-md">
+      <div class="row items-center q-col-gutter-sm">
+        <div class="col-12 col-sm">
+          <div class="text-h6" v-text="domainForm.data.domain"></div>
+          <div class="text-caption text-grey-7">
+            Configure pricing, limits, and promotions for this domain.
+          </div>
+        </div>
+        <div class="col-12 col-sm-auto">
+          <div class="row q-col-gutter-sm">
+            <div class="col-12 col-sm-auto">
+              <q-btn
+                flat
+                color="grey-7"
+                icon="content_copy"
+                label="Copy signup link"
+                class="full-width"
+                @click="copySignupLink"
+              >
+                <q-tooltip
+                  >Copy the public signup URL to share with buyers</q-tooltip
+                >
+              </q-btn>
+            </div>
+            <div class="col-12 col-sm-auto">
+              <q-btn
+                flat
+                color="grey-7"
+                icon="open_in_new"
+                label="Open signup page"
+                class="full-width"
+                @click="open('/ext/nostrnames/signup/' + domainForm.data.id)"
+              ></q-btn>
+            </div>
+          </div>
+        </div>
+      </div>
+    </q-card>
+
+    <!-- Section: Basics -->
+    <q-card class="q-pa-lg q-mt-md">
+      <div class="text-subtitle1 q-mb-xs">Domain basics</div>
+      <div class="text-caption text-grey-7 q-mb-md">
+        Wallet and currency apply to every sale on this domain. The base price
+        is what a standard name costs per year.
+      </div>
+
+      <div class="row q-col-gutter-md">
+        <div class="col-12 col-md-6">
+          <q-input
+            readonly
+            filled
+            dense
+            v-model.trim="domainForm.data.domain"
+            label="Domain"
+          ></q-input>
+        </div>
+        <div class="col-12 col-md-6">
+          <q-select
+            filled
+            dense
+            emit-value
+            map-options
+            v-model="domainForm.data.currency"
+            :options="currencyOptions"
+            label="Currency"
+          ></q-select>
+        </div>
+        <div class="col-12 col-md-6">
+          <q-input
+            filled
+            dense
+            v-model="domainForm.data.cost"
+            type="number"
+            min="0"
+            step="any"
+            label="Base price per year"
+            hint="What a standard name costs. Premium pricing below adds on top."
+          ></q-input>
+        </div>
+        <div class="col-12 col-md-6">
+          <q-input
+            filled
+            dense
+            v-model="domainForm.data.cost_extra.max_years"
+            type="number"
+            min="1"
+            step="1"
+            label="Maximum years per purchase"
+            hint="Buyers can register for up to this many years at once."
+          ></q-input>
+        </div>
+      </div>
+
+      <q-expansion-item
+        class="q-mt-md"
+        icon="admin_panel_settings"
+        label="Advanced"
+        header-class="text-grey-7"
+      >
+        <q-input
+          filled
+          dense
+          class="q-mt-sm"
+          v-model="domainForm.data.cost_extra.transfer_secret"
+          type="password"
+          :disable="!domainForm.unlockTransferSecret"
+          label="Transfer secret"
+          hint="Leave blank to keep your current secret. Changing it invalidates issued transfer codes."
+        >
+          <template v-slot:after>
+            <q-btn
+              flat
+              dense
+              round
+              :icon="domainForm.unlockTransferSecret ? 'lock_open' : 'lock'"
+              @click="domainForm.unlockTransferSecret = !domainForm.unlockTransferSecret"
+            >
+              <q-tooltip>
+                <span
+                  v-text="domainForm.unlockTransferSecret ? 'Lock field' : 'Unlock to edit'"
+                ></span>
+              </q-tooltip>
+            </q-btn>
+          </template>
+        </q-input>
+        <q-checkbox
+          v-if="domainForm.data.cost_extra.transfers_enabled"
+          v-model="domainForm.data.cost_extra.disable_transfers"
+          label="Disable transfers"
+        />
+        <q-btn
+          outline
+          color="primary"
+          icon="payments"
+          class="q-mt-md"
+          label="Approve referral payouts"
+          @click="authorizeRewards"
+        />
+        <p class="text-caption">
+          Approve a limit on the domain wallet before enabling referral bonuses.
+          Receiving wallets belong to other users.
+        </p>
+      </q-expansion-item>
+    </q-card>
+
+    <!-- Section: Pricing strategies -->
+    <q-card class="q-pa-lg q-mt-md">
+      <div class="row items-center no-wrap q-mb-md">
+        <div class="col">
+          <div class="text-subtitle1">Pricing strategies</div>
+          <div class="text-caption text-grey-7">
+            Combine any of the three rules below. Base price applies to
+            everything else.
+          </div>
+        </div>
+      </div>
+
+      <!-- How pricing is calculated — collapsed by default, dense trigger -->
+      <q-expansion-item
+        dense
+        icon="calculate"
+        label="How pricing is calculated"
+        header-class="text-caption text-grey-8"
+        class="q-mb-md"
+      >
+        <div class="nip5-surface-soft q-pa-md rounded-borders q-mt-sm">
+          <div class="nip5-formula">
+            <div class="nip5-formula__step">
+              <div class="row items-center no-wrap q-mb-xs">
+                <q-icon name="payments" size="xs" class="q-mr-xs"></q-icon>
+                <span class="text-weight-medium">Base</span>
+              </div>
+              <div class="text-caption text-grey-7">
+                Per-year price from domain basics.
+              </div>
+            </div>
+            <div class="nip5-formula__op">→</div>
+            <div class="nip5-formula__step">
+              <div class="row items-center no-wrap q-mb-xs">
+                <q-icon name="emoji_events" size="xs" class="q-mr-xs"></q-icon>
+                <span class="text-weight-medium">Highest premium</span>
+              </div>
+              <div class="text-caption text-grey-7">
+                Length or popularity, whichever is higher.
+              </div>
+            </div>
+            <div class="nip5-formula__op">×</div>
+            <div class="nip5-formula__step">
+              <div class="row items-center no-wrap q-mb-xs">
+                <q-icon name="schedule" size="xs" class="q-mr-xs"></q-icon>
+                <span class="text-weight-medium">Years</span>
+              </div>
+              <div class="text-caption text-grey-7">
+                Multiplied by the buyer's selected duration.
+              </div>
+            </div>
+            <div class="nip5-formula__op">−</div>
+            <div class="nip5-formula__step">
+              <div class="row items-center no-wrap q-mb-xs">
+                <q-icon name="local_offer" size="xs" class="q-mr-xs"></q-icon>
+                <span class="text-weight-medium">Promo</span>
+              </div>
+              <div class="text-caption text-grey-7">
+                Promo-code discount applied last.
+              </div>
+            </div>
+            <div class="nip5-formula__op">=</div>
+            <div class="nip5-formula__step nip5-formula__step--total">
+              <div class="row items-center no-wrap q-mb-xs">
+                <q-icon name="receipt_long" size="xs" class="q-mr-xs"></q-icon>
+                <span class="text-weight-medium text-primary">Total</span>
+              </div>
+              <div class="text-caption text-grey-7">
+                Shown in the live preview on the right.
+              </div>
+            </div>
+          </div>
+        </div>
+      </q-expansion-item>
+
+      <div class="row q-col-gutter-md">
+        <!-- Card A: Length-based -->
+        <div class="col-12 col-md-6">
+          <q-card
+            id="strategy-length"
+            flat
+            bordered
+            class="full-height q-pa-md"
+          >
+            <div class="row items-center no-wrap q-mb-sm">
+              <q-icon
+                name="straighten"
+                size="sm"
+                class="q-mr-sm text-primary"
+              ></q-icon>
+              <div class="col">
+                <div class="text-subtitle2">Length-based pricing</div>
+              </div>
+              <q-chip
+                dense
+                :outline="!hasCharCountRules"
+                :color="hasCharCountRules ? 'primary' : undefined"
+                :text-color="hasCharCountRules ? 'white' : undefined"
+              >
+                <span v-text="hasCharCountRules ? 'Active' : 'Inactive'"></span>
+              </q-chip>
+            </div>
+            <div class="text-caption text-grey-7 q-mb-md">
+              Charge more for short, memorable names. For example, three-letter
+              handles can cost more than ten-letter ones.
+            </div>
+
+            <div v-if="!hasCharCountRules" class="nip5-empty-state q-mb-sm">
+              <q-icon name="straighten" size="32px" color="grey-5"></q-icon>
+              <div class="text-subtitle2 q-mt-sm">No length brackets yet</div>
+              <div class="text-caption text-grey-7 q-mb-md">
+                Add brackets to charge premium rates for short handles.
+              </div>
+              <div class="row q-gutter-sm justify-center">
+                <q-btn
+                  unelevated
+                  color="primary"
+                  icon="auto_awesome"
+                  label="Use common presets"
+                  size="sm"
+                  @click="insertLengthPresets"
+                >
+                  <q-tooltip>
+                    Adds ≤3, ≤4, ≤6 brackets at 8×, 4×, 2× the base price.
+                  </q-tooltip>
+                </q-btn>
+                <q-btn
+                  outline
+                  color="primary"
+                  icon="add"
+                  label="Add bracket"
+                  size="sm"
+                  @click="addCharCountCost"
+                ></q-btn>
+              </div>
+            </div>
+
+            <template v-else>
+              <div
+                v-for="(item, index) in domainForm.data.cost_extra.char_count_cost"
+                :key="'cc' + index"
+                class="row q-col-gutter-sm q-mb-sm items-end"
+              >
+                <div class="col-12 col-sm">
+                  <q-input
+                    filled
+                    dense
+                    v-model.number="item.bracket"
+                    type="number"
+                    min="1"
+                    step="1"
+                    label="Up to N chars"
+                    @blur="sortCharCountCosts"
+                  ></q-input>
+                </div>
+                <div class="col-12 col-sm">
+                  <q-input
+                    filled
+                    dense
+                    v-model.number="item.amount"
+                    type="number"
+                    min="0"
+                    step="any"
+                    label="Price / year"
+                  ></q-input>
+                </div>
+                <div class="col-auto">
+                  <q-btn
+                    flat
+                    dense
+                    round
+                    icon="delete"
+                    color="grey-7"
+                    @click="removeCharCountCost(index)"
+                  >
+                    <q-tooltip>Remove bracket</q-tooltip>
+                  </q-btn>
+                </div>
+              </div>
+              <q-btn
+                outline
+                color="primary"
+                icon="add"
+                label="Add length bracket"
+                size="sm"
+                @click="addCharCountCost"
+              ></q-btn>
+            </template>
+          </q-card>
+        </div>
+
+        <!-- Card B: Popularity -->
+        <div class="col-12 col-md-6">
+          <q-card id="strategy-rank" flat bordered class="full-height q-pa-md">
+            <div class="row items-center no-wrap q-mb-sm">
+              <q-icon
+                name="trending_up"
+                size="sm"
+                class="q-mr-sm text-primary"
+              ></q-icon>
+              <div class="col">
+                <div class="text-subtitle2">Popularity pricing</div>
+              </div>
+              <q-chip
+                dense
+                :outline="!hasRankRules"
+                :color="hasRankRules ? 'primary' : undefined"
+                :text-color="hasRankRules ? 'white' : undefined"
+              >
+                <span v-text="hasRankRules ? 'Active' : 'Inactive'"></span>
+              </q-chip>
+            </div>
+            <div class="text-caption text-grey-7 q-mb-md">
+              Charge more for names that appear in the Cloudflare top-domains
+              list. Refresh the ranking data from the admin settings.
+              <q-icon name="info" size="xs" class="q-ml-xs">
+                <q-tooltip>
+                  Requires a Cloudflare API token configured in the extension
+                  settings.
+                </q-tooltip>
+              </q-icon>
+            </div>
+
+            <div v-if="!hasRankRules" class="nip5-empty-state q-mb-sm">
+              <q-icon name="trending_up" size="32px" color="grey-5"></q-icon>
+              <div class="text-subtitle2 q-mt-sm">No popularity tiers yet</div>
+              <div class="text-caption text-grey-7 q-mb-md">
+                Add tiers to charge premium rates for popular names.
+              </div>
+              <q-btn
+                outline
+                color="primary"
+                icon="add"
+                label="Add rank tier"
+                size="sm"
+                @click="addRankCost"
+              ></q-btn>
+            </div>
+
+            <template v-else>
+              <div
+                v-for="(item, index) in domainForm.data.cost_extra.rank_cost"
+                :key="'rc' + index"
+                class="row q-col-gutter-sm q-mb-sm items-end"
+              >
+                <div class="col-12 col-sm">
+                  <q-select
+                    filled
+                    dense
+                    emit-value
+                    map-options
+                    v-model="item.bracket"
+                    :options="rankBracketOptions"
+                    label="Up to rank"
+                    @update:model-value="sortRankCosts"
+                  ></q-select>
+                </div>
+                <div class="col-12 col-sm">
+                  <q-input
+                    filled
+                    dense
+                    v-model.number="item.amount"
+                    type="number"
+                    min="0"
+                    step="any"
+                    label="Price / year"
+                  ></q-input>
+                </div>
+                <div class="col-auto">
+                  <q-btn
+                    flat
+                    dense
+                    round
+                    icon="delete"
+                    color="grey-7"
+                    @click="removeRankCost(index)"
+                  >
+                    <q-tooltip>Remove tier</q-tooltip>
+                  </q-btn>
+                </div>
+              </div>
+              <q-btn
+                outline
+                color="primary"
+                icon="add"
+                label="Add rank tier"
+                size="sm"
+                @click="addRankCost"
+              ></q-btn>
+            </template>
+          </q-card>
+        </div>
+
+        <!-- Card C: Promotions -->
+        <div class="col-12">
+          <q-card id="strategy-promo" flat bordered class="q-pa-md">
+            <div class="row items-center no-wrap q-mb-sm">
+              <q-icon
+                name="local_offer"
+                size="sm"
+                class="q-mr-sm text-primary"
+              ></q-icon>
+              <div class="col">
+                <div class="text-subtitle2">Promo codes</div>
+              </div>
+              <q-chip
+                dense
+                :outline="!hasPromotions"
+                :color="hasPromotions ? 'primary' : undefined"
+                :text-color="hasPromotions ? 'white' : undefined"
+              >
+                <span v-text="hasPromotions ? 'Active' : 'Inactive'"></span>
+              </q-chip>
+            </div>
+            <div class="text-caption text-grey-7 q-mb-md">
+              Offer discounts or reward referrers. Buyers apply a code at
+              checkout. Discount and bonus together cannot exceed 100&percnt;.
+            </div>
+
+            <div v-if="!hasPromotions" class="nip5-empty-state q-mb-sm">
+              <q-icon name="local_offer" size="32px" color="grey-5"></q-icon>
+              <div class="text-subtitle2 q-mt-sm">No promo codes yet</div>
+              <div class="text-caption text-grey-7 q-mb-md">
+                Create a code to offer a discount or reward a referrer.
+              </div>
+              <q-btn
+                outline
+                color="primary"
+                icon="add"
+                label="Add promo code"
+                size="sm"
+                @click="addPromotion"
+              ></q-btn>
+            </div>
+
+            <template v-else>
+              <div
+                v-for="(item, index) in domainForm.data.cost_extra.promotions"
+                :key="'promo' + index"
+                class="nip5-promo-item q-mb-sm"
+              >
+                <div class="row items-center q-mb-sm q-gutter-x-xs">
+                  <q-icon
+                    name="local_offer"
+                    size="xs"
+                    class="q-mr-sm text-primary"
+                  ></q-icon>
+                  <div class="col text-caption text-grey-7">
+                    Promo
+                    <span
+                      v-if="item.code"
+                      class="text-weight-medium text-monospace"
+                      v-text="'· ' + item.code"
+                    ></span>
+                  </div>
+                  <q-chip
+                    v-if="promoExceedsLimit(item)"
+                    dense
+                    color="negative"
+                    text-color="white"
+                    icon="warning"
+                    class="q-mr-xs"
+                  >
+                    Over 100%
+                  </q-chip>
+                  <q-btn
+                    flat
+                    dense
+                    round
+                    icon="delete"
+                    color="grey-7"
+                    @click="removePromotion(index)"
+                  >
+                    <q-tooltip>Remove promo code</q-tooltip>
+                  </q-btn>
+                </div>
+
+                <div class="row q-col-gutter-sm q-mb-sm">
+                  <div class="col-12 col-md-4">
+                    <q-input
+                      filled
+                      dense
+                      v-model.trim="item.code"
+                      label="Code"
+                      hint="What buyers type at checkout"
+                    ></q-input>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <q-input
+                      filled
+                      dense
+                      v-model.number="item.buyer_discount_percent"
+                      type="number"
+                      min="0"
+                      max="100"
+                      step="any"
+                      label="Buyer discount %"
+                      suffix="%"
+                    ></q-input>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <q-input
+                      filled
+                      dense
+                      v-model.number="item.referer_bonus_percent"
+                      type="number"
+                      min="0"
+                      max="100"
+                      step="any"
+                      label="Referrer bonus %"
+                      suffix="%"
+                    ></q-input>
+                  </div>
+                </div>
+
+                <q-input
+                  filled
+                  dense
+                  v-model.trim="item.selected_referer"
+                  label="Only when referred by (optional)"
+                  hint="Lock this promo to a single referrer identifier"
+                ></q-input>
+              </div>
+
+              <q-btn
+                outline
+                color="primary"
+                icon="add"
+                label="Add promo code"
+                size="sm"
+                @click="addPromotion"
+              ></q-btn>
+            </template>
+          </q-card>
+        </div>
+      </div>
+    </q-card>
+  </div>
+
+  <!-- Sidebar: live preview -->
+  <div class="col-12 col-lg-4">
+    <q-card class="q-pa-md nip5-sticky-sidebar">
+      <div class="text-subtitle1 q-mb-xs">Live price preview</div>
+      <div class="text-caption text-grey-7 q-mb-md">
+        Type any name to see what a buyer would pay. Updates as you edit
+        pricing.
+      </div>
+
+      <q-input
+        filled
+        dense
+        v-model.trim="previewName"
+        label="Test identifier"
+        placeholder="yourname"
+      >
+        <template v-slot:append>
+          <span class="text-grey-7 text-caption"
+            >@<span v-text="domainForm.data.domain"></span
+          ></span>
+        </template>
+      </q-input>
+
+      <q-input
+        filled
+        dense
+        class="q-mt-sm"
+        v-model.number="previewRank"
+        type="number"
+        min="0"
+        step="1"
+        label="Simulated rank (optional)"
+        hint="Leave 0 to assume the name is unranked."
+      ></q-input>
+
+      <q-list bordered class="q-mt-md">
+        <q-item>
+          <q-item-section>Base price</q-item-section>
+          <q-item-section side>
+            <span v-text="formatPrice(domainForm.data.cost)"></span>
+          </q-item-section>
+        </q-item>
+        <q-separator></q-separator>
+        <q-item v-if="preview.lengthBonus > 0">
+          <q-item-section>
+            Length bonus
+            <q-item-label caption v-text="preview.lengthReason"></q-item-label>
+          </q-item-section>
+          <q-item-section side>
+            <span v-text="'+ ' + formatPrice(preview.lengthBonus)"></span>
+          </q-item-section>
+        </q-item>
+        <q-item v-if="preview.rankBonus > 0">
+          <q-item-section>
+            Popularity bonus
+            <q-item-label caption v-text="preview.rankReason"></q-item-label>
+          </q-item-section>
+          <q-item-section side>
+            <span v-text="'+ ' + formatPrice(preview.rankBonus)"></span>
+          </q-item-section>
+        </q-item>
+        <q-separator></q-separator>
+        <q-item class="nip5-surface-soft">
+          <q-item-section class="text-weight-bold">Total / year</q-item-section>
+          <q-item-section side class="text-weight-bold">
+            <span v-text="formatPrice(preview.pricePerYear)"></span>
+          </q-item-section>
+        </q-item>
+      </q-list>
+    </q-card>
+  </div>
+</div>
+
+<!-- Sticky save bar — pinned at the bottom of the content area so it is
+     always discoverable while editing. -->
+
+<div class="fixed-bottom nip5-bottom">
+  <div class="nip5-save-bar full-width">
+    <div class="row items-center q-col-gutter-sm q-px-md q-py-sm">
+      <div class="col text-caption text-grey-7">
+        <q-icon name="info" size="xs" class="q-mr-xs"></q-icon>
+        Changes are only applied when you press Save.
+      </div>
+      <div class="col-auto">
+        <q-btn
+          unelevated
+          color="primary"
+          icon="save"
+          label="Save changes"
+          @click="saveDomain"
+          :disable="domainForm.data.wallet == null || domainForm.data.currency == null"
+        ></q-btn>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,28 @@
+body {
+  background: transparent !important;
+}
+#nostrnames {
+  padding: 24px;
+}
+.lnbits__dialog-card {
+  overflow-wrap: anywhere;
+}
+canvas {
+  max-width: 100%;
+  height: auto !important;
+}
+.body--light #nostrnames .q-card {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+}
+@media (max-width: 599px) {
+  #nostrnames {
+    padding: 24px 16px;
+  }
+}
+
+#nostrnames:not(.dashboard) {
+  padding: 16px;
+}
+.nip5-bottom {
+  z-index: 20;
+}
