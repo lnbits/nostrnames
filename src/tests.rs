@@ -171,3 +171,46 @@ fn safe_origins_and_cloudflare_names() {
     );
     assert!(provider::names("x\n<xx>\n", false).is_err())
 }
+
+#[test]
+fn promotion_rounds_half_cent_to_even() {
+    let mut d = domain_fixture();
+    d.config=Policy::parse(&json!({"promotions":[{"code":"HALF","buyer_discount_percent":50,"referer_bonus_percent":0}]}), None).unwrap();
+    let offer = json!({"promo_code":"HALF"});
+    for (cost, net) in [(101, 51), (103, 51), (105, 53), (107, 53)] {
+        d.cost = cost;
+        assert_eq!(d.quote("name", None, &offer).unwrap().amount, net)
+    }
+}
+
+#[test]
+fn stale_and_unpaid_activation_guards_precede_storage() {
+    let mut a = addr();
+    a.state = "draft".into();
+    assert!(crate::payments::activate(&mut a, false).is_err());
+    a.active = false;
+    assert!(crate::payments::activate(&mut a, true).is_err());
+    a.state = "pending".into();
+    assert!(crate::payments::activate(&mut a, false).is_err());
+    a.detail.paid = true;
+    assert!(crate::payments::activate(&mut a, true).is_err());
+}
+
+#[test]
+fn oversized_and_invalid_rankings_never_start_writing() {
+    let rows = (0..31)
+        .map(|i| format!("name{i}"))
+        .collect::<Vec<_>>()
+        .join("\r\n");
+    for data in [
+        json!({"bucket":1,"identifiers":rows}),
+        json!({"bucket":1000001,"identifiers":"bob"}),
+        json!({"bucket":4,"identifiers":"alice\nbob@example.org"}),
+    ] {
+        assert!(provider::import_rows(data).is_err());
+    }
+    assert_eq!(
+        provider::names("  alice\r\nBob\n ALICE \n", false).unwrap(),
+        ["alice", "bob"]
+    );
+}

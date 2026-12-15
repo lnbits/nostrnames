@@ -6259,8 +6259,8 @@ function makeDomain(baseMixin, info, context) {
             const amount = Number(item.amount) || 0
             if (rank <= bracket && amount > base + lengthBonus) {
               const bonus = amount - (base + lengthBonus)
-              if (amount - base > rankBonus) {
-                rankBonus = amount - base - lengthBonus
+              if (bonus > rankBonus) {
+                rankBonus = bonus
                 rankReason = `Top ${bracket.toLocaleString()}`
               }
             }
@@ -6515,15 +6515,15 @@ function makeSignup(baseMixin, info, context) {
         this.searchTimer = setTimeout(() => this.checkAvailability(q), delay)
       },
       checkAvailability(q) {
-        const params = new URLSearchParams({q, years: this.form.years})
+        const years = this.form.years
+        const current = () =>
+          (this.form.local_part || '').trim() === q && this.form.years === years
+        const params = new URLSearchParams({q, years})
         axios
           .get(`/domain/${this.domain_id}/search?${params}`)
           .then(res => {
             const data = res.data || {}
-            if ((data.identifier || '').trim() !== q.toLowerCase()) {
-              // Stale response, ignore
-              return
-            }
+            if (!current()) return
             if (data.available && data.price != null) {
               this.availability = {
                 state: 'available',
@@ -6555,6 +6555,7 @@ function makeSignup(baseMixin, info, context) {
             }
           })
           .catch(err => {
+            if (!current()) return
             this.availability = {
               state: 'invalid',
               price: null,

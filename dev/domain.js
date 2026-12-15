@@ -84,8 +84,8 @@ function makeDomain(baseMixin, info, context) {
             const amount = Number(item.amount) || 0
             if (rank <= bracket && amount > base + lengthBonus) {
               const bonus = amount - (base + lengthBonus)
-              if (amount - base > rankBonus) {
-                rankBonus = amount - base - lengthBonus
+              if (bonus > rankBonus) {
+                rankBonus = bonus
                 rankReason = `Top ${bracket.toLocaleString()}`
               }
             }
