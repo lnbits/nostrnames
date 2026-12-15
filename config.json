@@ -1,0 +1,916 @@
+{
+  "id": "nostrnames",
+  "name": "Nostr Names",
+  "short_description": "Sell and manage NIP-05 identities with Lightning, promotions and shared relay lists.",
+  "tile": "/ext-assets/nostrnames/image/nostrnip5.png",
+  "version": "0.1.0",
+  "min_lnbits_version": "1.7.1",
+  "extension_type": "wasm",
+  "contributors": [
+    {
+      "name": "leesalminen",
+      "uri": "https://github.com/leesalminen",
+      "role": "Contributor"
+    },
+    {
+      "name": "dni",
+      "uri": "https://github.com/dni",
+      "role": "Contributor"
+    },
+    {
+      "name": "Vlad Stan",
+      "uri": "https://github.com/motorina0",
+      "role": "Contributor"
+    }
+  ],
+  "license": "MIT",
+  "wasm": {
+    "module": "wasm/nostrnames.wasm",
+    "wit": "wasm/nostrnames.wit",
+    "world": "nostrnames",
+    "exports": [
+      {
+        "name": "wallets",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "domains",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "create-domain",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "update-domain",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "domain",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "delete-domain",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "lookup",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "display",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "search",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "check",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "addresses",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "paginated",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "issue",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "edit",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "delete",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "activate",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "refund",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "retry",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "display-address",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "rotate",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "session",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "my-addresses",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "buy-user",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "buy",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "edit-user",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "delete-user",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "code",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "lock",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "unlock",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "transfer",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "lnaddress",
+        "visibility": "public",
+        "sync": true
+      },
+      {
+        "name": "settings",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "save-settings",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "refresh",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "import-rows",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "rank",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "set-rank",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "provision",
+        "visibility": "authenticated",
+        "sync": true
+      },
+      {
+        "name": "recover",
+        "visibility": "event",
+        "sync": true
+      },
+      {
+        "name": "record-payment",
+        "visibility": "event",
+        "sync": true
+      },
+      {
+        "name": "provision-all",
+        "visibility": "event",
+        "sync": true
+      }
+    ]
+  },
+  "events": {
+    "onInvoicePaid": "record-payment"
+  },
+  "ui_routes": [
+    {
+      "path": "/nostrnames",
+      "auth": "user",
+      "entrypoint": "ui/index.html",
+      "path_params": {}
+    },
+    {
+      "path": "/nostrnames/admin",
+      "auth": "admin",
+      "entrypoint": "ui/index.html",
+      "path_params": {}
+    },
+    {
+      "path": "/nostrnames/domain/{domain_id}",
+      "auth": "user",
+      "entrypoint": "ui/index.html",
+      "path_params": {
+        "domain_id": "domain_id"
+      }
+    },
+    {
+      "path": "/nostrnames/signup/{domain_id}",
+      "auth": "public",
+      "entrypoint": "ui/index.html",
+      "path_params": {
+        "domain_id": "domain_id"
+      }
+    },
+    {
+      "path": "/nostrnames/account/{domain_id}",
+      "auth": "user",
+      "entrypoint": "ui/index.html",
+      "path_params": {
+        "domain_id": "domain_id"
+      }
+    },
+    {
+      "path": "/nostrnames/rotate/{domain_id}/{address_id}",
+      "auth": "public",
+      "entrypoint": "ui/index.html",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      }
+    }
+  ],
+  "api_routes": [
+    {
+      "method": "GET",
+      "path": "/wallets",
+      "export": "wallets",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "GET",
+      "path": "/domains",
+      "export": "domains",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "POST",
+      "path": "/domain",
+      "export": "create-domain",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "PUT",
+      "path": "/domain",
+      "export": "update-domain",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "GET",
+      "path": "/domain/{domain_id}",
+      "export": "domain",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/domain/{domain_id}",
+      "export": "delete-domain",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/domain/{domain_id}/nostr.json",
+      "export": "lookup",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/domain/{domain_id}/display",
+      "export": "display",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/domain/{domain_id}/search",
+      "export": "search",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/domain/{domain_id}/payments/{payment_hash}",
+      "export": "check",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "payment_hash": "payment_hash"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/addresses",
+      "export": "addresses",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "GET",
+      "path": "/addresses/paginated",
+      "export": "paginated",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "POST",
+      "path": "/domain/{domain_id}/address",
+      "export": "issue",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/domain/{domain_id}/address/{address_id}",
+      "export": "edit",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/domain/{domain_id}/address/{address_id}",
+      "export": "delete",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/domain/{domain_id}/address/{address_id}/activate",
+      "export": "activate",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/domain/{domain_id}/address/{address_id}/reimburse",
+      "export": "refund",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/domain/{domain_id}/address/{address_id}/recover",
+      "export": "retry",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/domain/{domain_id}/address/{address_id}/display",
+      "export": "display-address",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/domain/{domain_id}/address/{address_id}/rotate",
+      "export": "rotate",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/user/session",
+      "export": "session",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "GET",
+      "path": "/user/addresses",
+      "export": "my-addresses",
+      "auth": "user",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "POST",
+      "path": "/user/domain/{domain_id}/address",
+      "export": "buy-user",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/public/domain/{domain_id}/address",
+      "export": "buy",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/user/domain/{domain_id}/address/{address_id}",
+      "export": "edit-user",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/user/domain/{domain_id}/address/{address_id}",
+      "export": "delete-user",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/user/domain/{domain_id}/address/{address_id}/delete",
+      "export": "delete-user",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/domain/{domain_id}/address/{address_id}/transfer",
+      "export": "code",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/domain/{domain_id}/address/lock",
+      "export": "lock",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/domain/{domain_id}/address/unlock",
+      "export": "unlock",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/domain/{domain_id}/address/transfer",
+      "export": "transfer",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/user/domain/{domain_id}/address/{address_id}/lnaddress",
+      "export": "lnaddress",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/user/domain/{domain_id}/address/{address_id}/lnaddress",
+      "export": "lnaddress",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "domain_id": "domain_id",
+        "address_id": "address_id"
+      },
+      "ownerContext": {
+        "table": "domains",
+        "idParam": "domain_id"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/settings",
+      "export": "settings",
+      "auth": "admin",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "POST",
+      "path": "/settings",
+      "export": "save-settings",
+      "auth": "admin",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "PUT",
+      "path": "/settings",
+      "export": "save-settings",
+      "auth": "admin",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "PUT",
+      "path": "/domain/ranking/{bucket}",
+      "export": "refresh",
+      "auth": "admin",
+      "response_mode": "http",
+      "path_params": {
+        "bucket": "bucket"
+      }
+    },
+    {
+      "method": "PATCH",
+      "path": "/domain/ranking/{bucket}",
+      "export": "import-rows",
+      "auth": "admin",
+      "response_mode": "http",
+      "path_params": {
+        "bucket": "bucket"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/ranking/search",
+      "export": "rank",
+      "auth": "admin",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "PUT",
+      "path": "/ranking",
+      "export": "set-rank",
+      "auth": "admin",
+      "response_mode": "http",
+      "path_params": {}
+    },
+    {
+      "method": "POST",
+      "path": "/provision",
+      "export": "provision",
+      "auth": "admin",
+      "response_mode": "http",
+      "path_params": {}
+    }
+  ],
+  "permissions": [
+    {
+      "id": "ext.storage.read",
+      "description": "Read owned domains, pricing, identities and receipts."
+    },
+    {
+      "id": "ext.storage.write",
+      "description": "Save domain settings, activation, recovery and transfer state."
+    },
+    {
+      "id": "ext.storage.transaction",
+      "description": "Commit one active identity, receipt and transfer per operation."
+    },
+    {
+      "id": "ext.storage.read_public",
+      "description": "Read only rankings, buyer proof digests, encrypted destinations and limited identity or fulfillment details across accounts.",
+      "policies": [
+        {
+          "table_name": "ranks",
+          "public_fields": [
+            "rank"
+          ]
+        },
+        {
+          "table_name": "buyers",
+          "public_fields": [
+            "id",
+            "proof_hash",
+            "valid_until",
+            "dest_key",
+            "dest_box",
+            "wallet_hash"
+          ]
+        },
+        {
+          "table_name": "admin",
+          "public_fields": [
+            "public_key"
+          ]
+        },
+        {
+          "table_name": "addresses",
+          "public_fields": [
+            "id",
+            "local_part",
+            "domain_id",
+            "pubkey",
+            "active",
+            "expires_at",
+            "view"
+          ],
+          "source_id_field": "buyer"
+        },
+        {
+          "table_name": "delivery",
+          "public_fields": [
+            "id",
+            "domain_id",
+            "handle",
+            "buyer",
+            "low",
+            "high",
+            "version",
+            "expires_at"
+          ],
+          "source_id_field": "channel"
+        },
+        {
+          "table_name": "credits",
+          "public_fields": [
+            "paid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wallet.list",
+      "description": "Verify receiving wallet ownership."
+    },
+    {
+      "id": "wallet.create_invoice_public",
+      "description": "Invoice only the owner-verified sale or buyer wallet.",
+      "policies": [
+        {
+          "table": "addresses",
+          "wallet_field": "wallet"
+        },
+        {
+          "table": "buyers",
+          "wallet_field": "wallet"
+        }
+      ]
+    },
+    {
+      "id": "wallet.create_fiat_invoice_public",
+      "description": "Offer only the payment provider selected by the domain owner.",
+      "policies": [
+        {
+          "table": "addresses",
+          "wallet_field": "wallet",
+          "provider_field": "provider"
+        }
+      ]
+    },
+    {
+      "id": "wallet.invoice_status",
+      "description": "Verify incoming payments by source, wallet, hash and amount."
+    },
+    {
+      "id": "wallet.pay_invoice_background",
+      "description": "Pay approved referral rewards once, only with a separate user grant for the domain wallet."
+    },
+    {
+      "id": "wallet.payments.refresh",
+      "description": "Reconcile an uncertain reward by payment hash from the owner schedule."
+    },
+    {
+      "id": "utils.basic",
+      "description": "Convert fiat prices and verify BOLT11 invoice amounts and hashes."
+    },
+    {
+      "id": "http.request",
+      "description": "Read Cloudflare Radar. Optional Lightning address provisioning requires a specific additional HTTPS grant.",
+      "policies": [
+        {
+          "host": "https://api.cloudflare.com"
+        }
+      ]
+    },
+    {
+      "id": "scheduler.user",
+      "description": "Reconcile payments and referral grants for domain owners.",
+      "policies": [
+        {
+          "handler": "recover",
+          "cron_expression": "* * * * *",
+          "timezone": "UTC",
+          "max_jobs_per_user": 1
+        }
+      ]
+    },
+    {
+      "id": "scheduler.extension",
+      "description": "Provision approved Lightning addresses in the privileged settings partition.",
+      "policies": [
+        {
+          "handler": "provision-all",
+          "cron_expression": "* * * * *",
+          "timezone": "UTC"
+        }
+      ]
+    }
+  ],
+  "warning": "Requires LNbits dev e3a66e8035a8708cae1614312dadfe57cd26d21e. The 1.7.1 release lacks storage transactions and invoice status.",
+  "schedules": [
+    {
+      "handler": "provision-all",
+      "cron_expression": "* * * * *",
+      "timezone": "UTC"
+    }
+  ]
+}

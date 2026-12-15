@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "tables": {
+    "domains": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "wallet",
+          "type": "string"
+        },
+        {
+          "name": "domain",
+          "type": "string"
+        },
+        {
+          "name": "currency",
+          "type": "string"
+        },
+        {
+          "name": "cost",
+          "type": "integer"
+        },
+        {
+          "name": "config",
+          "type": "string"
+        },
+        {
+          "name": "time",
+          "type": "integer"
+        },
+        {
+          "name": "provider",
+          "type": "string"
+        }
+      ]
+    },
+    "addresses": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "domain_id",
+          "type": "string"
+        },
+        {
+          "name": "wallet",
+          "type": "string"
+        },
+        {
+          "name": "local_part",
+          "type": "string"
+        },
+        {
+          "name": "buyer",
+          "type": "string"
+        },
+        {
+          "name": "pubkey",
+          "type": "string"
+        },
+        {
+          "name": "active",
+          "type": "boolean"
+        },
+        {
+          "name": "expires_at",
+          "type": "integer"
+        },
+        {
+          "name": "time",
+          "type": "integer"
+        },
+        {
+          "name": "reimburse_amount",
+          "type": "integer"
+        },
+        {
+          "name": "state",
+          "type": "string"
+        },
+        {
+          "name": "provider",
+          "type": "string"
+        },
+        {
+          "name": "payment_hash",
+          "type": "string"
+        },
+        {
+          "name": "view",
+          "type": "string"
+        },
+        {
+          "name": "detail",
+          "type": "string"
+        }
+      ]
+    },
+    "claims": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "address_id",
+          "type": "string"
+        }
+      ]
+    },
+    "receipts": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "address_id",
+          "type": "string"
+        }
+      ]
+    },
+    "ranks": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "rank",
+          "type": "integer"
+        }
+      ]
+    },
+    "admin": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "public_key",
+          "type": "string"
+        },
+        {
+          "name": "private_key",
+          "type": "string"
+        },
+        {
+          "name": "settings",
+          "type": "string"
+        }
+      ]
+    },
+    "buyers": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "wallet",
+          "type": "string"
+        },
+        {
+          "name": "wallet_hash",
+          "type": "string"
+        },
+        {
+          "name": "proof_hash",
+          "type": "string"
+        },
+        {
+          "name": "valid_until",
+          "type": "integer"
+        },
+        {
+          "name": "dest_key",
+          "type": "string"
+        },
+        {
+          "name": "dest_box",
+          "type": "string"
+        }
+      ]
+    },
+    "delivery": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "domain_id",
+          "type": "string"
+        },
+        {
+          "name": "handle",
+          "type": "string"
+        },
+        {
+          "name": "buyer",
+          "type": "string"
+        },
+        {
+          "name": "low",
+          "type": "integer"
+        },
+        {
+          "name": "high",
+          "type": "integer"
+        },
+        {
+          "name": "version",
+          "type": "string"
+        },
+        {
+          "name": "expires_at",
+          "type": "integer"
+        },
+        {
+          "name": "channel",
+          "type": "string"
+        }
+      ]
+    },
+    "provisioning": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "version",
+          "type": "string"
+        },
+        {
+          "name": "state",
+          "type": "string"
+        },
+        {
+          "name": "link_id",
+          "type": "string"
+        },
+        {
+          "name": "endpoint",
+          "type": "string"
+        }
+      ]
+    },
+    "credits": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "paid",
+          "type": "boolean"
+        }
+      ]
+    },
+    "bonuses": {
+      "fields": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "address_id",
+          "type": "string"
+        },
+        {
+          "name": "wallet",
+          "type": "string"
+        },
+        {
+          "name": "target",
+          "type": "string"
+        },
+        {
+          "name": "amount",
+          "type": "integer"
+        },
+        {
+          "name": "hash",
+          "type": "string"
+        },
+        {
+          "name": "state",
+          "type": "string"
+        }
+      ]
+    }
+  }
+}
