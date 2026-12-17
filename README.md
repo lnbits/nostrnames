@@ -2,7 +2,7 @@
 
 A Rust WASM migration of **[LNbits Nostr NIP-5](https://github.com/lnbits/nostrnip5/tree/3fed76aeec0afbe373da9479a13d927fc5dc09b0)** by leesalminen, dni, Vlad Stan and LNbits. Sell NIP-05 identities on a domain you control. Buyers can pay with Lightning, set a public key and relays, rotate keys or transfer an identity. Merchants can issue identities manually, configure promotions and offer optional Lightning addresses.
 
-**Requires [LNbits dev e3a66e8035a8708cae1614312dadfe57cd26d21e](https://github.com/lnbits/lnbits/commit/e3a66e8035a8708cae1614312dadfe57cd26d21e).** The dev checkout reports 1.7.1. The released 1.7.1 lacks the storage transactions and invoice status methods this component uses. Install on the exact dev revision. This is a fresh installation with separate storage. It does not import the Python database.
+**Requires LNbits 1.8.0-rc1 or later.** Verified against [LNbits core b8e160f74de0118bc2e0e25f7b905000c059d0a8](https://github.com/lnbits/lnbits/commit/b8e160f74de0118bc2e0e25f7b905000c059d0a8). This extension uses core support for transactional name registration and invoice status checks. This is a fresh installation with separate storage. It does not import the Python database.
 
 ![Merchant dashboard with synthetic identities in light mode](docs/dashboard.png)
 
@@ -10,7 +10,7 @@ A Rust WASM migration of **[LNbits Nostr NIP-5](https://github.com/lnbits/nostrn
 
 ## Set up a domain
 
-1. Download `nostrnames-0.1.0.zip` and `SHA256SUMS` from the release. Run `shasum -a 256 -c SHA256SUMS` in the same folder. Install the verified runtime ZIP through the WASM extension manager on your development instance. GitHub's automatic source archives are for developers.
+1. Download `nostrnames-0.1.1.zip` and `SHA256SUMS` from the release. Run `shasum -a 256 -c SHA256SUMS` in the same folder. Install the verified runtime ZIP through the WASM extension manager on your development instance. GitHub's automatic source archives are for developers.
 2. Approve the required permissions, activate the extension and enable it for your account. Open `/ext/nostrnames`, choose **Add domain**, select your receiving wallet and set a yearly price in whole sats or fiat. Check the spelling and wallet before saving. Both stay bound to the domain.
 3. Copy the domain ID and configure the web server on that domain. For nginx, replace the example LNbits hostname and `DOMAIN_ID` in this location block. Preserve the query string and serve the JSON directly. Avoid stale caching when keys change.
 
@@ -100,6 +100,6 @@ make test-integration PYTHON="$LNBITS_CORE_PATH/.venv/bin/python"
 
 ## Release
 
-Review visual comparisons and the successful main workflow. Tag the exact verified commit `v0.1.0`. The tag workflow verifies the runtime ZIP and passes that same ZIP and checksum file to the release job. Download the public assets anonymously and recheck the digest before distribution. Registration requires a compatible numbered LNbits release.
+Review visual comparisons and the successful main workflow. Tag the exact verified commit `v0.1.1`. The tag workflow verifies the runtime ZIP and passes that same ZIP and checksum file to the release job. Download the public assets anonymously and recheck the digest before distribution. Registration requires a compatible numbered LNbits release.
 
 The original MIT license, contributor credits, templates and artwork are preserved. Bridge and WIT adaptations are credited in [THIRD_PARTY_LICENSE](THIRD_PARTY_LICENSE).
