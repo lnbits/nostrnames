@@ -102,6 +102,8 @@ interface utils-lightning {
   record invoice-payment-hash-response { payment-hash: string }
   invoice-payment-hash: func(request: bolt11-request) -> invoice-payment-hash-response;
   record bolt11-request { bolt11: string }
+  record invoice { payment-hash: option<string>, amount-msat: option<u64>, expires-at: option<u64> }
+  decode-invoice: func(request: bolt11-request) -> invoice;
   record invoice-amount-msat-response { amount-msat: option<u64> }
   invoice-amount-msat: func(request: bolt11-request) -> invoice-amount-msat-response;
 }
@@ -145,6 +147,7 @@ world nostrnames {
   export edit: func(input: string) -> string;
   export delete: func(input: string) -> string;
   export activate: func(input: string) -> string;
+  export check-credit: func(input: string) -> string;
   export refund: func(input: string) -> string;
   export retry: func(input: string) -> string;
   export display-address: func(input: string) -> string;

@@ -5850,7 +5850,21 @@ function makeIndex(baseMixin, info, context) {
             'GET',
             `/domain/${address.domain_id}` + `/address/${address.id}/reimburse`
           )
-          .then(function (response) {
+          .then(async function (response) {
+            if (response.data.check_credit) {
+              await LNbits.api.request(
+                'POST',
+                `/buyer/${encodeURIComponent(response.data.check_credit)}/check-credit`,
+                {payment_hash: response.data.payment_hash}
+              )
+              response = await LNbits.api.request(
+                'GET',
+                `/domain/${address.domain_id}/address/${address.id}/reimburse`
+              )
+              if (response.data.check_credit) {
+                throw new Error('Refund status is uncertain. Check the buyer wallet.')
+              }
+            }
             if (response.data.paid) {
               self.getAddresses()
               return
