@@ -541,7 +541,18 @@ async function compare() {
               const prompt = page
                 .locator('.q-dialog')
                 .filter({hasText: 'Background payments'})
-              await button('Allow', prompt).click()
+              const grantUrl =
+                base + '/api/v1/extension/nostrnames/permissions/background-payment'
+              const [response] = await Promise.all([
+                page.waitForResponse(
+                  r => r.request().method() === 'POST' && r.url() === grantUrl
+                ),
+                button('Allow', prompt).click()
+              ])
+              assert.equal(response.status(), 200, 'Referral payout approval failed')
+              const {grant} = await response.json()
+              assert.equal(grant.wallet_id, wallet)
+              assert.equal(grant.enabled, true)
             }
             await page.goto('about:blank')
             await profile.clearCookies()
