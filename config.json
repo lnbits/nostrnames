@@ -110,6 +110,11 @@
         "sync": true
       },
       {
+        "name": "check-credit",
+        "visibility": "public",
+        "sync": true
+      },
+      {
         "name": "refund",
         "visibility": "authenticated",
         "sync": true
@@ -495,6 +500,20 @@
       "path_params": {
         "domain_id": "domain_id",
         "address_id": "address_id"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/buyer/{buyer_id}/check-credit",
+      "export": "check-credit",
+      "auth": "public",
+      "response_mode": "http",
+      "path_params": {
+        "buyer_id": "buyer_id"
+      },
+      "ownerContext": {
+        "table": "buyers",
+        "idParam": "buyer_id"
       }
     },
     {

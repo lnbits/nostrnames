@@ -1,6 +1,6 @@
 use crate::{
     Result, api, host,
-    lnbits::extension::host as wit,
+    lnbits::extension::{host as wit, utils_lightning as lightning},
     model::{Address, Domain, digest, key, main_units},
     provider,
 };
@@ -174,24 +174,90 @@ pub fn check(input: Value) -> Result {
         json!({"paid":a.detail.paid,"active":a.live(host::now()),"refund_owed":a.reimburse_amount>0,"state":a.state}),
     )
 }
+// The buyer owns the incoming invoice. A caller cannot supply a payment
+// outcome: core verifies its extension, buyer owner and source before reading it.
+pub fn check_credit(input: Value) -> Result {
+    let source = key(&input, "buyer_id")?;
+    let hash = key(&input, "payment_hash")?;
+    if hash.len() != 64 || !hash.bytes().all(|b| b.is_ascii_hexdigit()) {
+        return Err("Invalid invoice hash.");
+    }
+    let status = host::status(hash, source);
+    let paid = final_credit(&status)?;
+    if !paid && host::exists_in("credits", hash, None) {
+        let saved: Value = host::get("credits", hash)?;
+        if saved["paid"] == true {
+            return Ok(json!({"ok":true}));
+        }
+    }
+    host::set("credits", &json!({"id":hash,"paid":paid}))?;
+    Ok(json!({"ok":true}))
+}
+
+fn final_credit(status: &wit::InvoiceStatusResponse) -> Result<bool> {
+    if status.pending || status.paid == status.failed || status.amount_msat <= 0 {
+        return Err("Refund status is uncertain. Check the buyer wallet before retrying.");
+    }
+    Ok(status.paid)
+}
+
 pub fn refund(input: Value) -> Result {
     let mut a = api::address(&input)?;
     if a.reimburse_amount == 0 || a.state != "refund" || !a.detail.paid || a.buyer.is_empty() {
         return Err("No verified wallet refund available.");
     }
-    if a.detail.refund_hash.is_empty() {
-        let (hash, bolt, _) =
-            host::invoice(&a.buyer, a.reimburse_amount, "sat", "NIP-05 reimbursement")?;
-        a.detail.refund_hash = hash;
-        a.detail.refund_bolt11 = bolt;
-        api::persist(&a, None)?
-    } else if refunded(&mut a)? {
-        return Ok(json!({"paid":true}));
+    let previous = a.detail.refund_hash.clone();
+    if !previous.is_empty() {
+        if refunded(&mut a)? {
+            return Ok(json!({"paid":true}));
+        }
+        let invoice = lightning::decode_invoice(&lightning::Bolt11Request {
+            bolt11: a.detail.refund_bolt11.clone(),
+        });
+        if invoice.payment_hash.as_deref() != Some(&previous)
+            || invoice.amount_msat != a.reimburse_amount.checked_mul(1000)
+        {
+            return Err("Refund invoice mismatch.");
+        }
+        if invoice.expires_at.ok_or("Missing invoice expiry.")? > host::now() {
+            return Ok(refund_view(&a));
+        }
+        // Expiry alone cannot prove non-payment. Ask the buyer's partition
+        // for an authoritative terminal result before replacing this invoice.
+        if !failed_credit(host::public("credits", &previous)?.as_ref()) {
+            return Ok(json!({"check_credit":a.buyer,"payment_hash":previous}));
+        }
     }
-    Ok(
-        json!({"address_id":a.id,"payment_hash":a.detail.refund_hash,"payment_request":a.detail.refund_bolt11}),
-    )
+    let (hash, bolt, _) =
+        host::invoice(&a.buyer, a.reimburse_amount, "sat", "NIP-05 reimbursement")?;
+    // Only expose the new invoice if this obligation is still current.
+    host::transaction(|tx| {
+        let mut current: Address = host::get_in("addresses", &a.id, Some(tx))?;
+        if current.state != "refund"
+            || current.detail.refund_hash != previous
+            || current.buyer != a.buyer
+            || current.reimburse_amount != a.reimburse_amount
+            || !current.detail.paid
+            || (!previous.is_empty()
+                && !failed_credit(host::public_in("credits", &previous, Some(tx))?.as_ref()))
+        {
+            return Err("Refund changed. Reopen the reimbursement.");
+        }
+        current.detail.refund_hash = hash;
+        current.detail.refund_bolt11 = bolt;
+        api::persist(&current, Some(tx))?;
+        Ok(refund_view(&current))
+    })
 }
+
+fn failed_credit(credit: Option<&Value>) -> bool {
+    credit.is_some_and(|row| row["paid"] == false)
+}
+
+fn refund_view(a: &Address) -> Value {
+    json!({"address_id":a.id,"payment_hash":a.detail.refund_hash,"payment_request":a.detail.refund_bolt11})
+}
+
 fn refunded(a: &mut Address) -> Result<bool> {
     if !a.detail.refund_hash.is_empty()
         && host::public("credits", &a.detail.refund_hash)?.is_some_and(|r| r["paid"] == true)
@@ -305,4 +371,32 @@ fn reconcile(job: &mut Value) -> Result<()> {
         host::set("bonuses", job)?;
     }
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn renewal_requires_terminal_failure() {
+        let mut status = wit::InvoiceStatusResponse {
+            paid: false,
+            pending: true,
+            failed: false,
+            amount_msat: 1000,
+        };
+        assert!(final_credit(&status).is_err());
+        status.pending = false;
+        assert!(final_credit(&status).is_err());
+        status.failed = true;
+        assert_eq!(final_credit(&status), Ok(false));
+        status.paid = true;
+        assert!(final_credit(&status).is_err());
+        status.failed = false;
+        assert_eq!(final_credit(&status), Ok(true));
+        assert!(!failed_credit(None));
+        assert!(!failed_credit(Some(&json!({}))));
+        assert!(!failed_credit(Some(&json!({"paid":true}))));
+        assert!(failed_credit(Some(&json!({"paid":false}))));
+    }
 }

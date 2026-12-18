@@ -91,6 +91,9 @@ impl Guest for Extension {
     fn activate(input: String) -> String {
         run(input, "activate", api::activate)
     }
+    fn check_credit(input: String) -> String {
+        run(input, "check-credit", payments::check_credit)
+    }
     fn refund(input: String) -> String {
         run(input, "refund", payments::refund)
     }
