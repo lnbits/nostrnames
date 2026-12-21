@@ -3,7 +3,7 @@
   "name": "Nostr Names",
   "short_description": "Sell and manage NIP-05 identities with Lightning, promotions and shared relay lists.",
   "tile": "/ext-assets/nostrnames/assets/icon.png",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "min_lnbits_version": "1.8.0-rc1",
   "extension_type": "wasm",
   "contributors": [
